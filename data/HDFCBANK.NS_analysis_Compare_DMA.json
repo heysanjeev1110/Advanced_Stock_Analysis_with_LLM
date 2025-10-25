@@ -1,0 +1,15 @@
+{
+  "stock": "HDFCBANK.NS",
+  "analysis_type": "Compare DMA",
+  "conclusion": "BULLISH \u2705",
+  "confidence": "Medium",
+  "reasoning": "DMA values show ascending order (10 DMA > 20 DMA > 30 DMA), indicating upward momentum. Gap between 10-20 DMA: 1.12%, Gap between 20-30 DMA: 0.69%",
+  "data_points": {
+    "dma_10": 992.2,
+    "dma_20": 981.2524999999999,
+    "dma_30": 974.5533333333333,
+    "gap_10_20_percent": 1.1156659473479156,
+    "gap_20_30_percent": 0.6874089326392251
+  },
+  "timestamp": "2025-10-25 08:44:28.456501"
+}

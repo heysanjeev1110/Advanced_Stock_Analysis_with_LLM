@@ -1,0 +1,13 @@
+{
+  "stock": "HDFCBANK.NS",
+  "analysis_type": "50 EMA Analysis",
+  "conclusion": "BEARISH \u274c",
+  "confidence": "High",
+  "reasoning": "The stock is trading 13.95% below its 50-day EMA, indicating strong bearish pressure.",
+  "data_points": {
+    "current_price": 994.75,
+    "ema_50": 1156.040529903518,
+    "difference_percent": -13.951978821796086
+  },
+  "timestamp": "2025-10-25 08:44:28.454556"
+}

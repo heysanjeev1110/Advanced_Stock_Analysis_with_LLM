@@ -1,0 +1,13 @@
+{
+  "stock": "HDFCBANK.NS",
+  "analysis_type": "200 EMA Analysis",
+  "conclusion": "BEARISH \u274c",
+  "confidence": "High",
+  "reasoning": "The stock is trading 36.34% below its 200-day EMA, indicating a strong bearish trend.",
+  "data_points": {
+    "current_price": 994.75,
+    "ema_200": 1562.6913965415981,
+    "difference_percent": -36.34379748928757
+  },
+  "timestamp": "2025-10-25 08:44:28.452269"
+}

@@ -1,0 +1,41 @@
+{
+  "stock": "BAJFINANCE.NS",
+  "analysis_type": "Option Chain Analysis",
+  "conclusion": "BEARISH \u274c",
+  "confidence": "High",
+  "reasoning": "Option Chain Analysis at current price \u20b91089.8:\n\nCALLS Analysis (3 strikes at/above current price):\n- Open Interest Sum: 2,354\n- LTP Sum: \u20b998.20\n- Volume Sum: 2,002\n- ASK Sum: \u20b9100.60\n\nPUTS Analysis (3 strikes at/below current price):\n- Open Interest Sum: 0\n- LTP Sum: \u20b90.00\n- Volume Sum: 0\n- ASK Sum: \u20b90.00\n\nSignal Analysis:\n- OI Signal: BEARISH (Calls OI: 2,354 vs Puts OI: 0)\n- LTP Signal: BEARISH (Calls LTP: \u20b998.20 vs Puts LTP: \u20b90.00)\n- Volume Signal: BEARISH (Calls Volume: 2,002 vs Puts Volume: 0)\n- ASK Signal: BEARISH (Calls ASK: \u20b9100.60 vs Puts ASK: \u20b90.00)\n",
+  "data_points": {
+    "current_price": 1089.8,
+    "calls_analysis": {
+      "oi_sum": "2354",
+      "ltp_sum": 98.19999999999999,
+      "volume_sum": "2002",
+      "ask_sum": 100.6,
+      "count": 3
+    },
+    "puts_analysis": {
+      "oi_sum": 0,
+      "ltp_sum": 0,
+      "volume_sum": 0,
+      "ask_sum": 0,
+      "count": 3
+    },
+    "signals": {
+      "oi": "BEARISH",
+      "ltp": "BEARISH",
+      "volume": "BEARISH",
+      "ask": "BEARISH"
+    },
+    "calls_strikes": [
+      1090,
+      1100,
+      1110
+    ],
+    "puts_strikes": [
+      1080,
+      1070,
+      1060
+    ]
+  },
+  "timestamp": "2025-10-25 08:44:32.082061"
+}

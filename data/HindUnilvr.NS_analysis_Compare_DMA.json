@@ -1,0 +1,15 @@
+{
+  "stock": "HindUnilvr.NS",
+  "analysis_type": "Compare DMA",
+  "conclusion": "NEUTRAL \u26a0\ufe0f",
+  "confidence": "Low",
+  "reasoning": "DMA values show mixed signals. 10 DMA above 20 DMA, 20 DMA below 30 DMA.",
+  "data_points": {
+    "dma_10": 2551.23,
+    "dma_20": 2536.625,
+    "dma_30": 2548.5633333333335,
+    "gap_10_20_percent": 0.5757650421327558,
+    "gap_20_30_percent": -0.4684338496590956
+  },
+  "timestamp": "2025-10-25 08:36:26.347792"
+}

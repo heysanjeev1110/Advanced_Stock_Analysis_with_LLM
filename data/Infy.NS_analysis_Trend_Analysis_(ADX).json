@@ -1,0 +1,14 @@
+{
+  "stock": "Infy.NS",
+  "analysis_type": "Trend Analysis (ADX)",
+  "conclusion": "NEUTRAL \u26a0\ufe0f",
+  "confidence": "Low",
+  "reasoning": "ADX of 15.80 indicates a weak or no trend. No clear trend direction.",
+  "data_points": {
+    "adx": 15.80172976258284,
+    "current_price": 1525.4,
+    "ema_50": 1493.2666690781039,
+    "trend_strength": "Weak"
+  },
+  "timestamp": "2025-10-25 08:36:22.395518"
+}

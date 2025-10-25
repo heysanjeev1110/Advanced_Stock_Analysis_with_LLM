@@ -1,0 +1,19 @@
+{
+  "symbol": "BAJFINANCE.NS",
+  "timestamp": "2025-10-25 08:44:32.074087",
+  "current_price": 1089.75,
+  "ema_200": 3849.1015252230877,
+  "ema_50": 1202.5889585621892,
+  "dma_10": 1062.69,
+  "dma_20": 1033.2375,
+  "dma_30": 1023.6516666666666,
+  "obv_last_5_days": [
+    168943757,
+    174644615,
+    175556239,
+    186699646,
+    180259369
+  ],
+  "adx": 30.6144044373674,
+  "calculation_notes": "EMA calculated using standard formula: EMA = (Close - Previous EMA) \u00d7 (2/(n+1)) + Previous EMA"
+}

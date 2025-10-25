@@ -1,0 +1,19 @@
+{
+  "symbol": "HDFCBANK.NS",
+  "timestamp": "2025-10-25 08:44:28.448160",
+  "current_price": 994.75,
+  "ema_200": 1562.6913965415981,
+  "ema_50": 1156.040529903518,
+  "dma_10": 992.2,
+  "dma_20": 981.2524999999999,
+  "dma_30": 974.5533333333333,
+  "obv_last_5_days": [
+    459188687,
+    481383889,
+    484855489,
+    528382015,
+    510674247
+  ],
+  "adx": 39.68595323721417,
+  "calculation_notes": "EMA calculated using standard formula: EMA = (Close - Previous EMA) \u00d7 (2/(n+1)) + Previous EMA"
+}

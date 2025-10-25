@@ -1,0 +1,13 @@
+{
+  "stock": "Infy.NS",
+  "analysis_type": "200 EMA Analysis",
+  "conclusion": "BEARISH \u274c",
+  "confidence": "Medium",
+  "reasoning": "The stock is trading 3.79% below its 200-day EMA, indicating moderate bearish pressure.",
+  "data_points": {
+    "current_price": 1525.4,
+    "ema_200": 1585.4305520709588,
+    "difference_percent": -3.7863879936301332
+  },
+  "timestamp": "2025-10-25 08:44:24.438582"
+}

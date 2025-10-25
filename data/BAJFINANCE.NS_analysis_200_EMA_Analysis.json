@@ -1,0 +1,13 @@
+{
+  "stock": "BAJFINANCE.NS",
+  "analysis_type": "200 EMA Analysis",
+  "conclusion": "BEARISH \u274c",
+  "confidence": "High",
+  "reasoning": "The stock is trading 71.69% below its 200-day EMA, indicating a strong bearish trend.",
+  "data_points": {
+    "current_price": 1089.75,
+    "ema_200": 3849.1015252230877,
+    "difference_percent": -71.6881980675519
+  },
+  "timestamp": "2025-10-25 08:44:32.075155"
+}

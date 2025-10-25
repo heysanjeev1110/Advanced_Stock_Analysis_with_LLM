@@ -1,0 +1,14 @@
+{
+  "stock": "Reliance.NS",
+  "analysis_type": "Trend Analysis (ADX)",
+  "conclusion": "BULLISH \u2705",
+  "confidence": "Medium",
+  "reasoning": "ADX of 34.50 indicates a strong trend. Price is trending upward.",
+  "data_points": {
+    "adx": 34.50166735277154,
+    "current_price": 1451.6,
+    "ema_50": 1399.9017867702576,
+    "trend_strength": "Strong"
+  },
+  "timestamp": "2025-10-25 08:36:18.347622"
+}

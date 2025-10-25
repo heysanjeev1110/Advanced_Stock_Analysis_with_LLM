@@ -1,0 +1,14 @@
+{
+  "stock": "BAJFINANCE.NS",
+  "analysis_type": "Trend Analysis (ADX)",
+  "conclusion": "BEARISH \u274c",
+  "confidence": "Medium",
+  "reasoning": "ADX of 30.61 indicates a strong trend. Price is trending downward.",
+  "data_points": {
+    "adx": 30.6144044373674,
+    "current_price": 1089.75,
+    "ema_50": 1202.5889585621892,
+    "trend_strength": "Strong"
+  },
+  "timestamp": "2025-10-25 08:36:30.241213"
+}

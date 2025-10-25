@@ -1,0 +1,30 @@
+{
+  "stock": "BAJFINANCE.NS",
+  "analysis_type": "Volume Increase Analysis",
+  "conclusion": "NEUTRAL \u26a0\ufe0f",
+  "confidence": "Low",
+  "reasoning": "Volume increases were inconsistent - 1 out of 4 days met the 5% threshold.",
+  "data_points": {
+    "obv_values": [
+      168943757,
+      174644615,
+      175556239,
+      186699646,
+      180259369
+    ],
+    "percentage_changes": [
+      3.374411757636004,
+      0.5219880383944274,
+      6.3474856054531905,
+      -3.4495389455639356
+    ],
+    "meets_threshold": [
+      false,
+      false,
+      true,
+      false
+    ],
+    "threshold": 5
+  },
+  "timestamp": "2025-10-25 08:44:32.076703"
+}

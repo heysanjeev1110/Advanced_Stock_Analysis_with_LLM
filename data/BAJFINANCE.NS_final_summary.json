@@ -1,0 +1,216 @@
+{
+  "stock": "BAJFINANCE.NS",
+  "date": "2025-10-25",
+  "results": [
+    {
+      "stock": "BAJFINANCE.NS",
+      "analysis_type": "200 EMA Analysis",
+      "conclusion": "BEARISH \u274c",
+      "confidence": "High",
+      "reasoning": "The stock is trading 71.69% below its 200-day EMA, indicating a strong bearish trend.",
+      "data_points": {
+        "current_price": 1089.75,
+        "ema_200": 3849.1015252230877,
+        "difference_percent": -71.6881980675519
+      },
+      "timestamp": "2025-10-25 08:44:32.075155"
+    },
+    {
+      "stock": "BAJFINANCE.NS",
+      "analysis_type": "50 EMA Analysis",
+      "conclusion": "BEARISH \u274c",
+      "confidence": "High",
+      "reasoning": "The stock is trading 9.38% below its 50-day EMA, indicating strong bearish pressure.",
+      "data_points": {
+        "current_price": 1089.75,
+        "ema_50": 1202.5889585621892,
+        "difference_percent": -9.383003041795678
+      },
+      "timestamp": "2025-10-25 08:44:32.075708"
+    },
+    {
+      "stock": "BAJFINANCE.NS",
+      "analysis_type": "Compare DMA",
+      "conclusion": "BULLISH \u2705",
+      "confidence": "Medium",
+      "reasoning": "DMA values show ascending order (10 DMA > 20 DMA > 30 DMA), indicating upward momentum. Gap between 10-20 DMA: 2.85%, Gap between 20-30 DMA: 0.94%",
+      "data_points": {
+        "dma_10": 1062.69,
+        "dma_20": 1033.2375,
+        "dma_30": 1023.6516666666666,
+        "gap_10_20_percent": 2.8505062969549693,
+        "gap_20_30_percent": 0.9364350828976633
+      },
+      "timestamp": "2025-10-25 08:44:32.076202"
+    },
+    {
+      "stock": "BAJFINANCE.NS",
+      "analysis_type": "Volume Increase Analysis",
+      "conclusion": "NEUTRAL \u26a0\ufe0f",
+      "confidence": "Low",
+      "reasoning": "Volume increases were inconsistent - 1 out of 4 days met the 5% threshold.",
+      "data_points": {
+        "obv_values": [
+          168943757,
+          174644615,
+          175556239,
+          186699646,
+          180259369
+        ],
+        "percentage_changes": [
+          3.374411757636004,
+          0.5219880383944274,
+          6.3474856054531905,
+          -3.4495389455639356
+        ],
+        "meets_threshold": [
+          false,
+          false,
+          true,
+          false
+        ],
+        "threshold": 5
+      },
+      "timestamp": "2025-10-25 08:44:32.076703"
+    },
+    {
+      "stock": "BAJFINANCE.NS",
+      "analysis_type": "Option Chain Analysis",
+      "conclusion": "BEARISH \u274c",
+      "confidence": "High",
+      "reasoning": "Option Chain Analysis at current price \u20b91089.8:\n\nCALLS Analysis (3 strikes at/above current price):\n- Open Interest Sum: 2,354\n- LTP Sum: \u20b998.20\n- Volume Sum: 2,002\n- ASK Sum: \u20b9100.60\n\nPUTS Analysis (3 strikes at/below current price):\n- Open Interest Sum: 0\n- LTP Sum: \u20b90.00\n- Volume Sum: 0\n- ASK Sum: \u20b90.00\n\nSignal Analysis:\n- OI Signal: BEARISH (Calls OI: 2,354 vs Puts OI: 0)\n- LTP Signal: BEARISH (Calls LTP: \u20b998.20 vs Puts LTP: \u20b90.00)\n- Volume Signal: BEARISH (Calls Volume: 2,002 vs Puts Volume: 0)\n- ASK Signal: BEARISH (Calls ASK: \u20b9100.60 vs Puts ASK: \u20b90.00)\n",
+      "data_points": {
+        "current_price": 1089.8,
+        "calls_analysis": {
+          "oi_sum": "2354",
+          "ltp_sum": 98.19999999999999,
+          "volume_sum": "2002",
+          "ask_sum": 100.6,
+          "count": 3
+        },
+        "puts_analysis": {
+          "oi_sum": 0,
+          "ltp_sum": 0,
+          "volume_sum": 0,
+          "ask_sum": 0,
+          "count": 3
+        },
+        "signals": {
+          "oi": "BEARISH",
+          "ltp": "BEARISH",
+          "volume": "BEARISH",
+          "ask": "BEARISH"
+        },
+        "calls_strikes": [
+          1090,
+          1100,
+          1110
+        ],
+        "puts_strikes": [
+          1080,
+          1070,
+          1060
+        ]
+      },
+      "timestamp": "2025-10-25 08:44:32.082061"
+    },
+    {
+      "stock": "BAJFINANCE.NS",
+      "analysis_type": "Sentiment Analysis",
+      "conclusion": "BULLISH \u2705",
+      "confidence": "High",
+      "reasoning": "Sentiment Analysis for BAJFINANCE.NS:\n\nOverall Sentiment Score: 0.193\nSources Analyzed: 4\n\nSources and URLs:\n1. Financial News\n   URL: https://news.google.com/search?q=Bajaj+Finance+stock+analysis&hl=en&gl=IN&ceid=IN:en\n   Sentiment: BULLISH (Score: 0.000)\n   Confidence: Medium\n   Method: Keyword analysis from Google News\n\n2. Social Media Sentiment\n   URL: https://twitter.com/search?q=Bajaj%20Finance%20stock\n   Sentiment: BULLISH (Score: 0.000)\n   Confidence: Low\n   Method: Twitter sentiment analysis (mock)\n\n3. Analyst Reports\n   URL: https://www.moneycontrol.com/india/stockpricequote/bajajfinance\n   Sentiment: NEUTRAL (Score: 0.000)\n   Confidence: High\n   Method: Analyst recommendation analysis\n\n4. Investment Forums\n   URL: https://www.reddit.com/r/IndianStreetBets/search/?q=Bajaj%20Finance\n   Sentiment: NEUTRAL (Score: 0.000)\n   Confidence: Low\n   Method: Forum discussion analysis\n\nAnalysis: Based on 4 sources, the overall sentiment is BULLISH with positive market sentiment.",
+      "data_points": {
+        "average_sentiment": 0.19331000980132865,
+        "sources_count": 4,
+        "sources": [
+          {
+            "source_name": "Financial News",
+            "url": "https://news.google.com/search?q=Bajaj+Finance+stock+analysis&hl=en&gl=IN&ceid=IN:en",
+            "sentiment": "BULLISH",
+            "confidence": "Medium",
+            "timestamp": "2025-10-25T08:44:36.290907",
+            "method": "Keyword analysis from Google News"
+          },
+          {
+            "source_name": "Social Media Sentiment",
+            "url": "https://twitter.com/search?q=Bajaj%20Finance%20stock",
+            "sentiment": "BULLISH",
+            "confidence": "Low",
+            "timestamp": "2025-10-25T08:44:36.292259",
+            "method": "Twitter sentiment analysis (mock)"
+          },
+          {
+            "source_name": "Analyst Reports",
+            "url": "https://www.moneycontrol.com/india/stockpricequote/bajajfinance",
+            "sentiment": "NEUTRAL",
+            "confidence": "High",
+            "timestamp": "2025-10-25T08:44:36.292266",
+            "method": "Analyst recommendation analysis"
+          },
+          {
+            "source_name": "Investment Forums",
+            "url": "https://www.reddit.com/r/IndianStreetBets/search/?q=Bajaj%20Finance",
+            "sentiment": "NEUTRAL",
+            "confidence": "Low",
+            "timestamp": "2025-10-25T08:44:36.292268",
+            "method": "Forum discussion analysis"
+          }
+        ],
+        "raw_data": {
+          "symbol": "BAJFINANCE.NS",
+          "sources": [
+            {
+              "name": "Financial News",
+              "url": "https://news.google.com/search?q=Bajaj+Finance+stock+analysis&hl=en&gl=IN&ceid=IN:en",
+              "sentiment": "BULLISH",
+              "sentiment_score": 0.6232400392053145,
+              "confidence": "Medium",
+              "timestamp": "2025-10-25T08:44:36.290907",
+              "method": "Keyword analysis from Google News"
+            },
+            {
+              "name": "Social Media Sentiment",
+              "url": "https://twitter.com/search?q=Bajaj%20Finance%20stock",
+              "sentiment": "BULLISH",
+              "sentiment_score": 0.2,
+              "confidence": "Low",
+              "timestamp": "2025-10-25T08:44:36.292259",
+              "method": "Twitter sentiment analysis (mock)",
+              "note": "This is a demonstration. Real implementation would use Twitter API."
+            },
+            {
+              "name": "Analyst Reports",
+              "url": "https://www.moneycontrol.com/india/stockpricequote/bajajfinance",
+              "sentiment": "NEUTRAL",
+              "sentiment_score": -0.1,
+              "confidence": "High",
+              "timestamp": "2025-10-25T08:44:36.292266",
+              "method": "Analyst recommendation analysis",
+              "note": "Based on recent analyst reports and recommendations"
+            },
+            {
+              "name": "Investment Forums",
+              "url": "https://www.reddit.com/r/IndianStreetBets/search/?q=Bajaj%20Finance",
+              "sentiment": "NEUTRAL",
+              "sentiment_score": 0.05,
+              "confidence": "Low",
+              "timestamp": "2025-10-25T08:44:36.292268",
+              "method": "Forum discussion analysis",
+              "note": "Based on recent discussions in investment forums"
+            }
+          ],
+          "timestamp": "2025-10-25T08:44:36.292269"
+        }
+      },
+      "timestamp": "2025-10-25 08:44:36.292298"
+    }
+  ],
+  "overall_signal": "BEARISH",
+  "reasoning": "The stock shows 2 positive signals, 3 negative signals, and 1 neutral signals.",
+  "recommendation": "Consider defensive positioning or waiting for better entry points.",
+  "risk_factors": "3 bearish signal(s) present",
+  "bullish_count": 2,
+  "bearish_count": 3,
+  "neutral_count": 1
+}

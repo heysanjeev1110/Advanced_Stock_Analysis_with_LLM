@@ -1,0 +1,30 @@
+{
+  "stock": "Reliance.NS",
+  "analysis_type": "Volume Increase Analysis",
+  "conclusion": "NEUTRAL \u26a0\ufe0f",
+  "confidence": "Low",
+  "reasoning": "Volume increases were inconsistent - 2 out of 4 days met the 5% threshold.",
+  "data_points": {
+    "obv_values": [
+      52477926,
+      77199904,
+      75133735,
+      56426645,
+      66127482
+    ],
+    "percentage_changes": [
+      47.10928934196066,
+      -2.6763880431768414,
+      -24.89838951837014,
+      17.191943628759073
+    ],
+    "meets_threshold": [
+      true,
+      false,
+      false,
+      true
+    ],
+    "threshold": 5
+  },
+  "timestamp": "2025-10-25 08:44:20.113440"
+}

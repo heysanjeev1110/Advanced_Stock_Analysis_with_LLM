@@ -1,0 +1,754 @@
+2025-10-25 08:05:32,013 - stock_analysis - INFO - [trace_action:59] - [ACTION] Logging system initialized | level=DEBUG | trace_enabled=True
+2025-10-25 08:05:32,013 - stock_analysis - INFO - [trace_action:59] - [ACTION] Starting trace logging test | 
+2025-10-25 08:05:32,013 - stock_analysis - DEBUG - [trace_step:65] - [STEP] Step 1 | Initializing test data | 
+2025-10-25 08:05:32,013 - stock_analysis - DEBUG - [trace_data:72] - [DATA] CSV | Loading stock data | rows=100 | columns=5
+2025-10-25 08:05:32,013 - stock_analysis - INFO - [trace_decision:102] - [DECISION] Analysis type | Reasoning: Using EMA 200 analysis | confidence=High
+2025-10-25 08:05:32,115 - stock_analysis - INFO - [trace_performance:77] - [PERFORMANCE] Data processing | Duration: 0.102s | records_processed=100
+2025-10-25 08:05:32,115 - stock_analysis - INFO - [trace_success:96] - [SUCCESS] Test data loaded | records=100
+2025-10-25 08:05:32,115 - stock_analysis - WARNING - [trace_warning:88] - [WARNING] Rate limit approaching |  | remaining_requests=5
+2025-10-25 08:05:32,116 - stock_analysis - ERROR - [trace_error:82] - [ERROR] ValueError: Test error for logging demonstration | Testing error logging | 
+2025-10-25 08:05:32,117 - stock_analysis - DEBUG - [trace_error:83] - [TRACEBACK] Traceback (most recent call last):
+  File "/Users/sanjeev/Documents/GitHub/LLM based Stock Analysis/test_trace_logging.py", line 37, in test_trace_logging
+    raise ValueError("Test error for logging demonstration")
+ValueError: Test error for logging demonstration
+
+2025-10-25 08:05:32,117 - stock_analysis - INFO - [trace_action:59] - [ACTION] Starting test_function | args_count=1 | kwargs_count=0
+2025-10-25 08:05:32,117 - stock_analysis - DEBUG - [trace_step:67] - [STEP] Processing data | data_size=25
+2025-10-25 08:05:32,172 - stock_analysis - INFO - [trace_success:96] - [SUCCESS] Completed test_function | duration=0.055s
+2025-10-25 08:05:32,172 - stock_analysis - INFO - [trace_performance:77] - [PERFORMANCE] test_function | Duration: 0.055s | 
+2025-10-25 08:05:32,172 - stock_analysis - INFO - [trace_success:94] - [SUCCESS] Function completed | Processed 25 records | 
+2025-10-25 08:05:32,172 - stock_analysis - INFO - [trace_action:59] - [ACTION] Starting test_function | args_count=1 | kwargs_count=0
+2025-10-25 08:05:32,173 - stock_analysis - DEBUG - [trace_step:67] - [STEP] Processing data | data_size=75
+2025-10-25 08:05:32,225 - stock_analysis - ERROR - [trace_error:82] - [ERROR] ValueError: Data size too large | Error in test_function | duration=0.052s
+2025-10-25 08:05:32,225 - stock_analysis - DEBUG - [trace_error:83] - [TRACEBACK] Traceback (most recent call last):
+  File "/Users/sanjeev/Documents/GitHub/LLM based Stock Analysis/trace_logger.py", line 121, in wrapper
+    result = func(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sanjeev/Documents/GitHub/LLM based Stock Analysis/test_trace_logging.py", line 48, in test_function
+    raise ValueError("Data size too large")
+ValueError: Data size too large
+
+2025-10-25 08:05:32,225 - stock_analysis - ERROR - [trace_error:82] - [ERROR] ValueError: Data size too large | Function failed as expected | 
+2025-10-25 08:05:32,226 - stock_analysis - DEBUG - [trace_error:83] - [TRACEBACK] Traceback (most recent call last):
+  File "/Users/sanjeev/Documents/GitHub/LLM based Stock Analysis/test_trace_logging.py", line 60, in test_trace_logging
+    result = test_function(75)
+             ^^^^^^^^^^^^^^^^^
+  File "/Users/sanjeev/Documents/GitHub/LLM based Stock Analysis/trace_logger.py", line 121, in wrapper
+    result = func(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/sanjeev/Documents/GitHub/LLM based Stock Analysis/test_trace_logging.py", line 48, in test_function
+    raise ValueError("Data size too large")
+ValueError: Data size too large
+
+2025-10-25 08:05:32,226 - stock_analysis - INFO - [trace_action:59] - [ACTION] Simulating stock analysis | stock=RELIANCE.NS
+2025-10-25 08:05:32,226 - stock_analysis - INFO - [trace_action:59] - [ACTION] Analyzing stock | stock=RELIANCE.NS
+2025-10-25 08:05:32,226 - stock_analysis - DEBUG - [trace_step:67] - [STEP] Fetching historical data | stock=RELIANCE.NS
+2025-10-25 08:05:32,249 - stock_analysis - INFO - [trace_success:96] - [SUCCESS] Data fetched | stock=RELIANCE.NS | records=200
+2025-10-25 08:05:32,249 - stock_analysis - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=RELIANCE.NS | analysis_type=EMA 200
+2025-10-25 08:05:32,260 - stock_analysis - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=RELIANCE.NS | analysis_type=EMA 200 | conclusion=NEUTRAL
+2025-10-25 08:05:32,260 - stock_analysis - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=RELIANCE.NS | analysis_type=Option Chain
+2025-10-25 08:05:32,273 - stock_analysis - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=RELIANCE.NS | analysis_type=Option Chain | conclusion=NEUTRAL
+2025-10-25 08:05:32,273 - stock_analysis - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=RELIANCE.NS | analysis_type=Volume Analysis
+2025-10-25 08:05:32,285 - stock_analysis - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=RELIANCE.NS | analysis_type=Volume Analysis | conclusion=BULLISH
+2025-10-25 08:05:32,285 - stock_analysis - INFO - [trace_action:59] - [ACTION] Analyzing stock | stock=INFY.NS
+2025-10-25 08:05:32,286 - stock_analysis - DEBUG - [trace_step:67] - [STEP] Fetching historical data | stock=INFY.NS
+2025-10-25 08:05:32,311 - stock_analysis - INFO - [trace_success:96] - [SUCCESS] Data fetched | stock=INFY.NS | records=200
+2025-10-25 08:05:32,311 - stock_analysis - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=INFY.NS | analysis_type=EMA 200
+2025-10-25 08:05:32,323 - stock_analysis - WARNING - [trace_warning:88] - [WARNING] Analysis returned no result |  | stock=INFY.NS | analysis_type=EMA 200
+2025-10-25 08:05:32,324 - stock_analysis - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=INFY.NS | analysis_type=Option Chain
+2025-10-25 08:05:32,336 - stock_analysis - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=INFY.NS | analysis_type=Option Chain | conclusion=BULLISH
+2025-10-25 08:05:32,336 - stock_analysis - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=INFY.NS | analysis_type=Volume Analysis
+2025-10-25 08:05:32,349 - stock_analysis - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=INFY.NS | analysis_type=Volume Analysis | conclusion=NEUTRAL
+2025-10-25 08:05:32,349 - stock_analysis - INFO - [trace_action:59] - [ACTION] Analyzing stock | stock=HDFCBANK.NS
+2025-10-25 08:05:32,349 - stock_analysis - DEBUG - [trace_step:67] - [STEP] Fetching historical data | stock=HDFCBANK.NS
+2025-10-25 08:05:32,374 - stock_analysis - INFO - [trace_success:96] - [SUCCESS] Data fetched | stock=HDFCBANK.NS | records=200
+2025-10-25 08:05:32,374 - stock_analysis - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=HDFCBANK.NS | analysis_type=EMA 200
+2025-10-25 08:05:32,387 - stock_analysis - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=HDFCBANK.NS | analysis_type=EMA 200 | conclusion=BEARISH
+2025-10-25 08:05:32,387 - stock_analysis - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=HDFCBANK.NS | analysis_type=Option Chain
+2025-10-25 08:05:32,399 - stock_analysis - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=HDFCBANK.NS | analysis_type=Option Chain | conclusion=BEARISH
+2025-10-25 08:05:32,399 - stock_analysis - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=HDFCBANK.NS | analysis_type=Volume Analysis
+2025-10-25 08:05:32,412 - stock_analysis - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=HDFCBANK.NS | analysis_type=Volume Analysis | conclusion=NEUTRAL
+2025-10-25 08:05:32,412 - stock_analysis - INFO - [trace_success:96] - [SUCCESS] Trace logging test completed | stocks_analyzed=3 | total_analyses=9
+2025-10-25 08:06:05,035 - main - INFO - [trace_action:59] - [ACTION] Main application starting | config_file=config.yaml | logging_level=DEBUG
+2025-10-25 08:06:05,036 - main - INFO - [trace_action:59] - [ACTION] Initializing StockAnalysisApp | 
+2025-10-25 08:06:05,036 - main - DEBUG - [trace_step:67] - [STEP] Creating PerceiveModule | 
+2025-10-25 08:06:05,036 - main - DEBUG - [trace_step:67] - [STEP] Creating MemoryModule | 
+2025-10-25 08:06:05,036 - main - DEBUG - [trace_step:67] - [STEP] Creating DecideModule | 
+2025-10-25 08:06:05,036 - main - DEBUG - [trace_step:67] - [STEP] Creating ActModule | 
+2025-10-25 08:06:05,036 - main - INFO - [trace_success:96] - [SUCCESS] StockAnalysisApp initialized | modules=['perceive', 'memory', 'decide', 'act']
+2025-10-25 08:06:30,902 - main - INFO - [trace_action:59] - [ACTION] Main application starting | config_file=config.yaml | logging_level=DEBUG
+2025-10-25 08:06:30,903 - main - INFO - [trace_action:59] - [ACTION] Initializing StockAnalysisApp | 
+2025-10-25 08:06:30,903 - main - DEBUG - [trace_step:67] - [STEP] Creating PerceiveModule | 
+2025-10-25 08:06:30,904 - main - DEBUG - [trace_step:67] - [STEP] Creating MemoryModule | 
+2025-10-25 08:06:30,904 - main - DEBUG - [trace_step:67] - [STEP] Creating DecideModule | 
+2025-10-25 08:06:30,904 - main - DEBUG - [trace_step:67] - [STEP] Creating ActModule | 
+2025-10-25 08:06:30,904 - main - INFO - [trace_success:96] - [SUCCESS] StockAnalysisApp initialized | modules=['perceive', 'memory', 'decide', 'act']
+2025-10-25 08:06:30,909 - main - INFO - [trace_action:59] - [ACTION] Starting analysis pipeline | stocks_count=5 | analysis_types_count=7
+2025-10-25 08:06:30,909 - main - DEBUG - [trace_step:67] - [STEP] Calculated total steps | total_steps=46
+2025-10-25 08:06:30,909 - main - INFO - [trace_action:59] - [ACTION] Starting analysis for stock | stock=Reliance.NS
+2025-10-25 08:06:30,910 - main - DEBUG - [trace_step:67] - [STEP] Fetching stock data | stock=Reliance.NS
+2025-10-25 08:06:30,940 - main - INFO - [trace_success:96] - [SUCCESS] Data fetched successfully | stock=Reliance.NS | data_points=254
+2025-10-25 08:06:30,940 - main - DEBUG - [trace_step:67] - [STEP] Storing indicators | stock=Reliance.NS
+2025-10-25 08:06:30,941 - main - INFO - [trace_success:96] - [SUCCESS] Indicators stored | stock=Reliance.NS
+2025-10-25 08:06:30,942 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=Reliance.NS | analysis_type=200 EMA Analysis
+2025-10-25 08:06:30,943 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=Reliance.NS | analysis_type=200 EMA Analysis | conclusion=BEARISH ❌
+2025-10-25 08:06:30,945 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=Reliance.NS | analysis_type=50 EMA Analysis
+2025-10-25 08:06:30,945 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=Reliance.NS | analysis_type=50 EMA Analysis | conclusion=BULLISH ✅
+2025-10-25 08:06:30,948 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=Reliance.NS | analysis_type=Compare DMA
+2025-10-25 08:06:30,949 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=Reliance.NS | analysis_type=Compare DMA | conclusion=NEUTRAL ⚠️
+2025-10-25 08:06:30,951 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=Reliance.NS | analysis_type=Volume Increase Analysis
+2025-10-25 08:06:30,951 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=Reliance.NS | analysis_type=Volume Increase Analysis | conclusion=NEUTRAL ⚠️
+2025-10-25 08:06:30,953 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=Reliance.NS | analysis_type=Option Chain Analysis
+2025-10-25 08:06:30,974 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=Reliance.NS | analysis_type=Option Chain Analysis | conclusion=BEARISH ❌
+2025-10-25 08:06:30,976 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=Reliance.NS | analysis_type=Trend Analysis (ADX)
+2025-10-25 08:06:30,976 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=Reliance.NS | analysis_type=Trend Analysis (ADX) | conclusion=BULLISH ✅
+2025-10-25 08:06:30,977 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=Reliance.NS | analysis_type=Sentiment Analysis
+2025-10-25 08:06:30,977 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=Reliance.NS | analysis_type=Sentiment Analysis | conclusion=POSITIVE 😊
+2025-10-25 08:06:30,986 - main - INFO - [trace_action:59] - [ACTION] Starting analysis for stock | stock=Infy.NS
+2025-10-25 08:06:30,987 - main - DEBUG - [trace_step:67] - [STEP] Fetching stock data | stock=Infy.NS
+2025-10-25 08:06:30,995 - main - INFO - [trace_success:96] - [SUCCESS] Data fetched successfully | stock=Infy.NS | data_points=257
+2025-10-25 08:06:30,995 - main - DEBUG - [trace_step:67] - [STEP] Storing indicators | stock=Infy.NS
+2025-10-25 08:06:30,996 - main - INFO - [trace_success:96] - [SUCCESS] Indicators stored | stock=Infy.NS
+2025-10-25 08:06:30,997 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=Infy.NS | analysis_type=200 EMA Analysis
+2025-10-25 08:06:30,997 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=Infy.NS | analysis_type=200 EMA Analysis | conclusion=BEARISH ❌
+2025-10-25 08:06:30,998 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=Infy.NS | analysis_type=50 EMA Analysis
+2025-10-25 08:06:30,999 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=Infy.NS | analysis_type=50 EMA Analysis | conclusion=BULLISH ✅
+2025-10-25 08:06:31,000 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=Infy.NS | analysis_type=Compare DMA
+2025-10-25 08:06:31,000 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=Infy.NS | analysis_type=Compare DMA | conclusion=NEUTRAL ⚠️
+2025-10-25 08:06:31,001 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=Infy.NS | analysis_type=Volume Increase Analysis
+2025-10-25 08:06:31,001 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=Infy.NS | analysis_type=Volume Increase Analysis | conclusion=NEUTRAL ⚠️
+2025-10-25 08:06:31,001 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=Infy.NS | analysis_type=Option Chain Analysis
+2025-10-25 08:06:31,013 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=Infy.NS | analysis_type=Option Chain Analysis | conclusion=BEARISH ❌
+2025-10-25 08:06:31,014 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=Infy.NS | analysis_type=Trend Analysis (ADX)
+2025-10-25 08:06:31,015 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=Infy.NS | analysis_type=Trend Analysis (ADX) | conclusion=NEUTRAL ⚠️
+2025-10-25 08:06:31,016 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=Infy.NS | analysis_type=Sentiment Analysis
+2025-10-25 08:06:31,017 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=Infy.NS | analysis_type=Sentiment Analysis | conclusion=POSITIVE 😊
+2025-10-25 08:06:31,024 - main - INFO - [trace_action:59] - [ACTION] Starting analysis for stock | stock=HindUnilvr.NS
+2025-10-25 08:06:31,025 - main - DEBUG - [trace_step:67] - [STEP] Fetching stock data | stock=HindUnilvr.NS
+2025-10-25 08:06:31,036 - main - INFO - [trace_success:96] - [SUCCESS] Data fetched successfully | stock=HindUnilvr.NS | data_points=249
+2025-10-25 08:06:31,036 - main - DEBUG - [trace_step:67] - [STEP] Storing indicators | stock=HindUnilvr.NS
+2025-10-25 08:06:31,037 - main - INFO - [trace_success:96] - [SUCCESS] Indicators stored | stock=HindUnilvr.NS
+2025-10-25 08:06:31,037 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=HindUnilvr.NS | analysis_type=200 EMA Analysis
+2025-10-25 08:06:31,038 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=HindUnilvr.NS | analysis_type=200 EMA Analysis | conclusion=BULLISH ✅
+2025-10-25 08:06:31,039 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=HindUnilvr.NS | analysis_type=50 EMA Analysis
+2025-10-25 08:06:31,039 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=HindUnilvr.NS | analysis_type=50 EMA Analysis | conclusion=BEARISH ❌
+2025-10-25 08:06:31,041 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=HindUnilvr.NS | analysis_type=Compare DMA
+2025-10-25 08:06:31,042 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=HindUnilvr.NS | analysis_type=Compare DMA | conclusion=NEUTRAL ⚠️
+2025-10-25 08:06:31,043 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=HindUnilvr.NS | analysis_type=Volume Increase Analysis
+2025-10-25 08:06:31,043 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=HindUnilvr.NS | analysis_type=Volume Increase Analysis | conclusion=NEUTRAL ⚠️
+2025-10-25 08:06:31,044 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=HindUnilvr.NS | analysis_type=Option Chain Analysis
+2025-10-25 08:06:31,051 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=HindUnilvr.NS | analysis_type=Option Chain Analysis | conclusion=BEARISH ❌
+2025-10-25 08:06:31,053 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=HindUnilvr.NS | analysis_type=Trend Analysis (ADX)
+2025-10-25 08:06:31,055 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=HindUnilvr.NS | analysis_type=Trend Analysis (ADX) | conclusion=BEARISH ❌
+2025-10-25 08:06:31,057 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=HindUnilvr.NS | analysis_type=Sentiment Analysis
+2025-10-25 08:06:31,057 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=HindUnilvr.NS | analysis_type=Sentiment Analysis | conclusion=POSITIVE 😊
+2025-10-25 08:06:31,070 - main - INFO - [trace_action:59] - [ACTION] Starting analysis for stock | stock=HDFCBANK.NS
+2025-10-25 08:06:31,070 - main - DEBUG - [trace_step:67] - [STEP] Fetching stock data | stock=HDFCBANK.NS
+2025-10-25 08:06:31,079 - main - INFO - [trace_success:96] - [SUCCESS] Data fetched successfully | stock=HDFCBANK.NS | data_points=254
+2025-10-25 08:06:31,079 - main - DEBUG - [trace_step:67] - [STEP] Storing indicators | stock=HDFCBANK.NS
+2025-10-25 08:06:31,080 - main - INFO - [trace_success:96] - [SUCCESS] Indicators stored | stock=HDFCBANK.NS
+2025-10-25 08:06:31,080 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=HDFCBANK.NS | analysis_type=200 EMA Analysis
+2025-10-25 08:06:31,080 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=HDFCBANK.NS | analysis_type=200 EMA Analysis | conclusion=BEARISH ❌
+2025-10-25 08:06:31,081 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=HDFCBANK.NS | analysis_type=50 EMA Analysis
+2025-10-25 08:06:31,081 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=HDFCBANK.NS | analysis_type=50 EMA Analysis | conclusion=BEARISH ❌
+2025-10-25 08:06:31,083 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=HDFCBANK.NS | analysis_type=Compare DMA
+2025-10-25 08:06:31,083 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=HDFCBANK.NS | analysis_type=Compare DMA | conclusion=BULLISH ✅
+2025-10-25 08:06:31,083 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=HDFCBANK.NS | analysis_type=Volume Increase Analysis
+2025-10-25 08:06:31,083 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=HDFCBANK.NS | analysis_type=Volume Increase Analysis | conclusion=NEUTRAL ⚠️
+2025-10-25 08:06:31,084 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=HDFCBANK.NS | analysis_type=Option Chain Analysis
+2025-10-25 08:06:31,092 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=HDFCBANK.NS | analysis_type=Option Chain Analysis | conclusion=BEARISH ❌
+2025-10-25 08:06:31,095 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=HDFCBANK.NS | analysis_type=Trend Analysis (ADX)
+2025-10-25 08:06:31,096 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=HDFCBANK.NS | analysis_type=Trend Analysis (ADX) | conclusion=BEARISH ❌
+2025-10-25 08:06:31,098 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=HDFCBANK.NS | analysis_type=Sentiment Analysis
+2025-10-25 08:06:31,099 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=HDFCBANK.NS | analysis_type=Sentiment Analysis | conclusion=POSITIVE 😊
+2025-10-25 08:06:31,113 - main - INFO - [trace_action:59] - [ACTION] Starting analysis for stock | stock=BAJFINANCE.NS
+2025-10-25 08:06:31,115 - main - DEBUG - [trace_step:67] - [STEP] Fetching stock data | stock=BAJFINANCE.NS
+2025-10-25 08:06:31,130 - main - INFO - [trace_success:96] - [SUCCESS] Data fetched successfully | stock=BAJFINANCE.NS | data_points=255
+2025-10-25 08:06:31,131 - main - DEBUG - [trace_step:67] - [STEP] Storing indicators | stock=BAJFINANCE.NS
+2025-10-25 08:06:31,132 - main - INFO - [trace_success:96] - [SUCCESS] Indicators stored | stock=BAJFINANCE.NS
+2025-10-25 08:06:31,133 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=BAJFINANCE.NS | analysis_type=200 EMA Analysis
+2025-10-25 08:06:31,133 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=BAJFINANCE.NS | analysis_type=200 EMA Analysis | conclusion=BEARISH ❌
+2025-10-25 08:06:31,134 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=BAJFINANCE.NS | analysis_type=50 EMA Analysis
+2025-10-25 08:06:31,134 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=BAJFINANCE.NS | analysis_type=50 EMA Analysis | conclusion=BEARISH ❌
+2025-10-25 08:06:31,135 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=BAJFINANCE.NS | analysis_type=Compare DMA
+2025-10-25 08:06:31,135 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=BAJFINANCE.NS | analysis_type=Compare DMA | conclusion=BULLISH ✅
+2025-10-25 08:06:31,136 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=BAJFINANCE.NS | analysis_type=Volume Increase Analysis
+2025-10-25 08:06:31,136 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=BAJFINANCE.NS | analysis_type=Volume Increase Analysis | conclusion=NEUTRAL ⚠️
+2025-10-25 08:06:31,137 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=BAJFINANCE.NS | analysis_type=Option Chain Analysis
+2025-10-25 08:06:31,145 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=BAJFINANCE.NS | analysis_type=Option Chain Analysis | conclusion=BEARISH ❌
+2025-10-25 08:06:31,146 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=BAJFINANCE.NS | analysis_type=Trend Analysis (ADX)
+2025-10-25 08:06:31,146 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=BAJFINANCE.NS | analysis_type=Trend Analysis (ADX) | conclusion=BEARISH ❌
+2025-10-25 08:06:31,146 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=BAJFINANCE.NS | analysis_type=Sentiment Analysis
+2025-10-25 08:06:31,147 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=BAJFINANCE.NS | analysis_type=Sentiment Analysis | conclusion=POSITIVE 😊
+2025-10-25 08:16:37,969 - main - INFO - [trace_action:59] - [ACTION] Main application starting | config_file=config.yaml | logging_level=DEBUG
+2025-10-25 08:16:37,969 - main - INFO - [trace_action:59] - [ACTION] Initializing StockAnalysisApp | 
+2025-10-25 08:16:37,969 - main - DEBUG - [trace_step:67] - [STEP] Creating PerceiveModule | 
+2025-10-25 08:16:37,970 - main - DEBUG - [trace_step:67] - [STEP] Creating MemoryModule | 
+2025-10-25 08:16:37,970 - main - DEBUG - [trace_step:67] - [STEP] Creating DecideModule | 
+2025-10-25 08:16:37,970 - main - DEBUG - [trace_step:67] - [STEP] Creating ActModule | 
+2025-10-25 08:16:37,970 - main - INFO - [trace_success:96] - [SUCCESS] StockAnalysisApp initialized | modules=['perceive', 'memory', 'decide', 'act']
+2025-10-25 08:16:48,328 - main - INFO - [trace_action:59] - [ACTION] Main application starting | config_file=config.yaml | logging_level=DEBUG
+2025-10-25 08:16:48,330 - main - INFO - [trace_action:59] - [ACTION] Initializing StockAnalysisApp | 
+2025-10-25 08:16:48,330 - main - DEBUG - [trace_step:67] - [STEP] Creating PerceiveModule | 
+2025-10-25 08:16:48,330 - main - DEBUG - [trace_step:67] - [STEP] Creating MemoryModule | 
+2025-10-25 08:16:48,330 - main - DEBUG - [trace_step:67] - [STEP] Creating DecideModule | 
+2025-10-25 08:16:48,330 - main - DEBUG - [trace_step:67] - [STEP] Creating ActModule | 
+2025-10-25 08:16:48,330 - main - INFO - [trace_success:96] - [SUCCESS] StockAnalysisApp initialized | modules=['perceive', 'memory', 'decide', 'act']
+2025-10-25 08:16:48,336 - main - INFO - [trace_action:59] - [ACTION] Starting analysis pipeline | stocks_count=5 | analysis_types_count=7
+2025-10-25 08:16:48,337 - main - DEBUG - [trace_step:67] - [STEP] Calculated total steps | total_steps=46
+2025-10-25 08:16:48,337 - main - INFO - [trace_action:59] - [ACTION] Starting analysis for stock | stock=Reliance.NS
+2025-10-25 08:16:48,337 - main - DEBUG - [trace_step:67] - [STEP] Fetching stock data | stock=Reliance.NS
+2025-10-25 08:16:48,356 - main - INFO - [trace_success:96] - [SUCCESS] Data fetched successfully | stock=Reliance.NS | data_points=254
+2025-10-25 08:16:48,357 - main - DEBUG - [trace_step:67] - [STEP] Storing indicators | stock=Reliance.NS
+2025-10-25 08:16:48,358 - main - INFO - [trace_success:96] - [SUCCESS] Indicators stored | stock=Reliance.NS
+2025-10-25 08:16:48,359 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=Reliance.NS | analysis_type=200 EMA Analysis
+2025-10-25 08:16:48,359 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=Reliance.NS | analysis_type=200 EMA Analysis | conclusion=BEARISH ❌
+2025-10-25 08:16:48,362 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=Reliance.NS | analysis_type=50 EMA Analysis
+2025-10-25 08:16:48,363 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=Reliance.NS | analysis_type=50 EMA Analysis | conclusion=BULLISH ✅
+2025-10-25 08:16:48,366 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=Reliance.NS | analysis_type=Compare DMA
+2025-10-25 08:16:48,367 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=Reliance.NS | analysis_type=Compare DMA | conclusion=NEUTRAL ⚠️
+2025-10-25 08:16:48,368 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=Reliance.NS | analysis_type=Volume Increase Analysis
+2025-10-25 08:16:48,369 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=Reliance.NS | analysis_type=Volume Increase Analysis | conclusion=NEUTRAL ⚠️
+2025-10-25 08:16:48,370 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=Reliance.NS | analysis_type=Option Chain Analysis
+2025-10-25 08:16:48,399 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=Reliance.NS | analysis_type=Option Chain Analysis | conclusion=BEARISH ❌
+2025-10-25 08:16:48,402 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=Reliance.NS | analysis_type=Trend Analysis (ADX)
+2025-10-25 08:16:48,403 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=Reliance.NS | analysis_type=Trend Analysis (ADX) | conclusion=BULLISH ✅
+2025-10-25 08:16:48,407 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=Reliance.NS | analysis_type=Sentiment Analysis
+2025-10-25 08:16:51,264 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=Reliance.NS | analysis_type=Sentiment Analysis | conclusion=BULLISH ✅
+2025-10-25 08:16:51,268 - main - INFO - [trace_action:59] - [ACTION] Starting analysis for stock | stock=Infy.NS
+2025-10-25 08:16:51,269 - main - DEBUG - [trace_step:67] - [STEP] Fetching stock data | stock=Infy.NS
+2025-10-25 08:16:51,274 - main - INFO - [trace_success:96] - [SUCCESS] Data fetched successfully | stock=Infy.NS | data_points=257
+2025-10-25 08:16:51,274 - main - DEBUG - [trace_step:67] - [STEP] Storing indicators | stock=Infy.NS
+2025-10-25 08:16:51,274 - main - INFO - [trace_success:96] - [SUCCESS] Indicators stored | stock=Infy.NS
+2025-10-25 08:16:51,275 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=Infy.NS | analysis_type=200 EMA Analysis
+2025-10-25 08:16:51,275 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=Infy.NS | analysis_type=200 EMA Analysis | conclusion=BEARISH ❌
+2025-10-25 08:16:51,276 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=Infy.NS | analysis_type=50 EMA Analysis
+2025-10-25 08:16:51,276 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=Infy.NS | analysis_type=50 EMA Analysis | conclusion=BULLISH ✅
+2025-10-25 08:16:51,276 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=Infy.NS | analysis_type=Compare DMA
+2025-10-25 08:16:51,277 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=Infy.NS | analysis_type=Compare DMA | conclusion=NEUTRAL ⚠️
+2025-10-25 08:16:51,277 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=Infy.NS | analysis_type=Volume Increase Analysis
+2025-10-25 08:16:51,277 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=Infy.NS | analysis_type=Volume Increase Analysis | conclusion=NEUTRAL ⚠️
+2025-10-25 08:16:51,278 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=Infy.NS | analysis_type=Option Chain Analysis
+2025-10-25 08:16:51,282 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=Infy.NS | analysis_type=Option Chain Analysis | conclusion=BEARISH ❌
+2025-10-25 08:16:51,283 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=Infy.NS | analysis_type=Trend Analysis (ADX)
+2025-10-25 08:16:51,283 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=Infy.NS | analysis_type=Trend Analysis (ADX) | conclusion=NEUTRAL ⚠️
+2025-10-25 08:16:51,283 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=Infy.NS | analysis_type=Sentiment Analysis
+2025-10-25 08:16:54,204 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=Infy.NS | analysis_type=Sentiment Analysis | conclusion=BULLISH ✅
+2025-10-25 08:16:54,211 - main - INFO - [trace_action:59] - [ACTION] Starting analysis for stock | stock=HindUnilvr.NS
+2025-10-25 08:16:54,211 - main - DEBUG - [trace_step:67] - [STEP] Fetching stock data | stock=HindUnilvr.NS
+2025-10-25 08:16:54,232 - main - INFO - [trace_success:96] - [SUCCESS] Data fetched successfully | stock=HindUnilvr.NS | data_points=249
+2025-10-25 08:16:54,232 - main - DEBUG - [trace_step:67] - [STEP] Storing indicators | stock=HindUnilvr.NS
+2025-10-25 08:16:54,234 - main - INFO - [trace_success:96] - [SUCCESS] Indicators stored | stock=HindUnilvr.NS
+2025-10-25 08:16:54,235 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=HindUnilvr.NS | analysis_type=200 EMA Analysis
+2025-10-25 08:16:54,236 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=HindUnilvr.NS | analysis_type=200 EMA Analysis | conclusion=BULLISH ✅
+2025-10-25 08:16:54,238 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=HindUnilvr.NS | analysis_type=50 EMA Analysis
+2025-10-25 08:16:54,240 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=HindUnilvr.NS | analysis_type=50 EMA Analysis | conclusion=BEARISH ❌
+2025-10-25 08:16:54,242 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=HindUnilvr.NS | analysis_type=Compare DMA
+2025-10-25 08:16:54,242 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=HindUnilvr.NS | analysis_type=Compare DMA | conclusion=NEUTRAL ⚠️
+2025-10-25 08:16:54,246 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=HindUnilvr.NS | analysis_type=Volume Increase Analysis
+2025-10-25 08:16:54,247 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=HindUnilvr.NS | analysis_type=Volume Increase Analysis | conclusion=NEUTRAL ⚠️
+2025-10-25 08:16:54,249 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=HindUnilvr.NS | analysis_type=Option Chain Analysis
+2025-10-25 08:16:54,261 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=HindUnilvr.NS | analysis_type=Option Chain Analysis | conclusion=BEARISH ❌
+2025-10-25 08:16:54,261 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=HindUnilvr.NS | analysis_type=Trend Analysis (ADX)
+2025-10-25 08:16:54,262 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=HindUnilvr.NS | analysis_type=Trend Analysis (ADX) | conclusion=BEARISH ❌
+2025-10-25 08:16:54,263 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=HindUnilvr.NS | analysis_type=Sentiment Analysis
+2025-10-25 08:16:57,270 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=HindUnilvr.NS | analysis_type=Sentiment Analysis | conclusion=BULLISH ✅
+2025-10-25 08:16:57,274 - main - INFO - [trace_action:59] - [ACTION] Starting analysis for stock | stock=HDFCBANK.NS
+2025-10-25 08:16:57,275 - main - DEBUG - [trace_step:67] - [STEP] Fetching stock data | stock=HDFCBANK.NS
+2025-10-25 08:16:57,280 - main - INFO - [trace_success:96] - [SUCCESS] Data fetched successfully | stock=HDFCBANK.NS | data_points=254
+2025-10-25 08:16:57,280 - main - DEBUG - [trace_step:67] - [STEP] Storing indicators | stock=HDFCBANK.NS
+2025-10-25 08:16:57,280 - main - INFO - [trace_success:96] - [SUCCESS] Indicators stored | stock=HDFCBANK.NS
+2025-10-25 08:16:57,280 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=HDFCBANK.NS | analysis_type=200 EMA Analysis
+2025-10-25 08:16:57,281 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=HDFCBANK.NS | analysis_type=200 EMA Analysis | conclusion=BEARISH ❌
+2025-10-25 08:16:57,281 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=HDFCBANK.NS | analysis_type=50 EMA Analysis
+2025-10-25 08:16:57,281 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=HDFCBANK.NS | analysis_type=50 EMA Analysis | conclusion=BEARISH ❌
+2025-10-25 08:16:57,281 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=HDFCBANK.NS | analysis_type=Compare DMA
+2025-10-25 08:16:57,281 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=HDFCBANK.NS | analysis_type=Compare DMA | conclusion=BULLISH ✅
+2025-10-25 08:16:57,282 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=HDFCBANK.NS | analysis_type=Volume Increase Analysis
+2025-10-25 08:16:57,282 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=HDFCBANK.NS | analysis_type=Volume Increase Analysis | conclusion=NEUTRAL ⚠️
+2025-10-25 08:16:57,282 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=HDFCBANK.NS | analysis_type=Option Chain Analysis
+2025-10-25 08:16:57,286 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=HDFCBANK.NS | analysis_type=Option Chain Analysis | conclusion=BEARISH ❌
+2025-10-25 08:16:57,286 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=HDFCBANK.NS | analysis_type=Trend Analysis (ADX)
+2025-10-25 08:16:57,286 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=HDFCBANK.NS | analysis_type=Trend Analysis (ADX) | conclusion=BEARISH ❌
+2025-10-25 08:16:57,287 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=HDFCBANK.NS | analysis_type=Sentiment Analysis
+2025-10-25 08:17:00,118 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=HDFCBANK.NS | analysis_type=Sentiment Analysis | conclusion=BULLISH ✅
+2025-10-25 08:17:00,169 - main - INFO - [trace_action:59] - [ACTION] Starting analysis for stock | stock=BAJFINANCE.NS
+2025-10-25 08:17:00,169 - main - DEBUG - [trace_step:67] - [STEP] Fetching stock data | stock=BAJFINANCE.NS
+2025-10-25 08:17:00,176 - main - INFO - [trace_success:96] - [SUCCESS] Data fetched successfully | stock=BAJFINANCE.NS | data_points=255
+2025-10-25 08:17:00,176 - main - DEBUG - [trace_step:67] - [STEP] Storing indicators | stock=BAJFINANCE.NS
+2025-10-25 08:17:00,177 - main - INFO - [trace_success:96] - [SUCCESS] Indicators stored | stock=BAJFINANCE.NS
+2025-10-25 08:17:00,177 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=BAJFINANCE.NS | analysis_type=200 EMA Analysis
+2025-10-25 08:17:00,177 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=BAJFINANCE.NS | analysis_type=200 EMA Analysis | conclusion=BEARISH ❌
+2025-10-25 08:17:00,178 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=BAJFINANCE.NS | analysis_type=50 EMA Analysis
+2025-10-25 08:17:00,178 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=BAJFINANCE.NS | analysis_type=50 EMA Analysis | conclusion=BEARISH ❌
+2025-10-25 08:17:00,178 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=BAJFINANCE.NS | analysis_type=Compare DMA
+2025-10-25 08:17:00,179 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=BAJFINANCE.NS | analysis_type=Compare DMA | conclusion=BULLISH ✅
+2025-10-25 08:17:00,179 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=BAJFINANCE.NS | analysis_type=Volume Increase Analysis
+2025-10-25 08:17:00,180 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=BAJFINANCE.NS | analysis_type=Volume Increase Analysis | conclusion=NEUTRAL ⚠️
+2025-10-25 08:17:00,180 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=BAJFINANCE.NS | analysis_type=Option Chain Analysis
+2025-10-25 08:17:00,189 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=BAJFINANCE.NS | analysis_type=Option Chain Analysis | conclusion=BEARISH ❌
+2025-10-25 08:17:00,191 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=BAJFINANCE.NS | analysis_type=Trend Analysis (ADX)
+2025-10-25 08:17:00,191 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=BAJFINANCE.NS | analysis_type=Trend Analysis (ADX) | conclusion=BEARISH ❌
+2025-10-25 08:17:00,192 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=BAJFINANCE.NS | analysis_type=Sentiment Analysis
+2025-10-25 08:17:12,208 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=BAJFINANCE.NS | analysis_type=Sentiment Analysis | conclusion=BULLISH ✅
+2025-10-25 08:21:15,156 - main - INFO - [trace_action:59] - [ACTION] Main application starting | config_file=config.yaml | logging_level=DEBUG
+2025-10-25 08:21:15,158 - main - INFO - [trace_action:59] - [ACTION] Initializing StockAnalysisApp | 
+2025-10-25 08:21:15,158 - main - DEBUG - [trace_step:67] - [STEP] Creating PerceiveModule | 
+2025-10-25 08:21:15,158 - main - DEBUG - [trace_step:67] - [STEP] Creating MemoryModule | 
+2025-10-25 08:21:15,158 - main - DEBUG - [trace_step:67] - [STEP] Creating DecideModule | 
+2025-10-25 08:21:15,158 - main - DEBUG - [trace_step:67] - [STEP] Creating ActModule | 
+2025-10-25 08:21:15,159 - main - INFO - [trace_success:96] - [SUCCESS] StockAnalysisApp initialized | modules=['perceive', 'memory', 'decide', 'act']
+2025-10-25 08:21:23,452 - main - INFO - [trace_action:59] - [ACTION] Main application starting | config_file=config.yaml | logging_level=DEBUG
+2025-10-25 08:21:23,458 - main - INFO - [trace_action:59] - [ACTION] Initializing StockAnalysisApp | 
+2025-10-25 08:21:23,458 - main - DEBUG - [trace_step:67] - [STEP] Creating PerceiveModule | 
+2025-10-25 08:21:23,459 - main - DEBUG - [trace_step:67] - [STEP] Creating MemoryModule | 
+2025-10-25 08:21:23,459 - main - DEBUG - [trace_step:67] - [STEP] Creating DecideModule | 
+2025-10-25 08:21:23,459 - main - DEBUG - [trace_step:67] - [STEP] Creating ActModule | 
+2025-10-25 08:21:23,459 - main - INFO - [trace_success:96] - [SUCCESS] StockAnalysisApp initialized | modules=['perceive', 'memory', 'decide', 'act']
+2025-10-25 08:21:55,567 - main - INFO - [trace_action:59] - [ACTION] Main application starting | config_file=config.yaml | logging_level=DEBUG
+2025-10-25 08:21:55,568 - main - INFO - [trace_action:59] - [ACTION] Initializing StockAnalysisApp | 
+2025-10-25 08:21:55,569 - main - DEBUG - [trace_step:67] - [STEP] Creating PerceiveModule | 
+2025-10-25 08:21:55,569 - main - DEBUG - [trace_step:67] - [STEP] Creating MemoryModule | 
+2025-10-25 08:21:55,569 - main - DEBUG - [trace_step:67] - [STEP] Creating DecideModule | 
+2025-10-25 08:21:55,569 - main - DEBUG - [trace_step:67] - [STEP] Creating ActModule | 
+2025-10-25 08:21:55,569 - main - INFO - [trace_success:96] - [SUCCESS] StockAnalysisApp initialized | modules=['perceive', 'memory', 'decide', 'act']
+2025-10-25 08:21:55,574 - main - INFO - [trace_action:59] - [ACTION] Starting analysis pipeline | stocks_count=4 | analysis_types_count=6
+2025-10-25 08:21:55,575 - main - DEBUG - [trace_step:67] - [STEP] Calculated total steps | total_steps=33
+2025-10-25 08:21:55,575 - main - INFO - [trace_action:59] - [ACTION] Starting analysis for stock | stock=Reliance.NS
+2025-10-25 08:21:55,576 - main - DEBUG - [trace_step:67] - [STEP] Fetching stock data | stock=Reliance.NS
+2025-10-25 08:21:55,658 - main - INFO - [trace_success:96] - [SUCCESS] Data fetched successfully | stock=Reliance.NS | data_points=254
+2025-10-25 08:21:55,658 - main - DEBUG - [trace_step:67] - [STEP] Storing indicators | stock=Reliance.NS
+2025-10-25 08:21:55,661 - main - INFO - [trace_success:96] - [SUCCESS] Indicators stored | stock=Reliance.NS
+2025-10-25 08:21:55,662 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=Reliance.NS | analysis_type=200 EMA Analysis
+2025-10-25 08:21:55,662 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=Reliance.NS | analysis_type=200 EMA Analysis | conclusion=BEARISH ❌
+2025-10-25 08:21:55,663 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=Reliance.NS | analysis_type=50 EMA Analysis
+2025-10-25 08:21:55,663 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=Reliance.NS | analysis_type=50 EMA Analysis | conclusion=BULLISH ✅
+2025-10-25 08:21:55,664 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=Reliance.NS | analysis_type=Compare DMA
+2025-10-25 08:21:55,664 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=Reliance.NS | analysis_type=Compare DMA | conclusion=NEUTRAL ⚠️
+2025-10-25 08:21:55,664 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=Reliance.NS | analysis_type=Volume Increase Analysis
+2025-10-25 08:21:55,665 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=Reliance.NS | analysis_type=Volume Increase Analysis | conclusion=NEUTRAL ⚠️
+2025-10-25 08:21:55,665 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=Reliance.NS | analysis_type=Option Chain Analysis
+2025-10-25 08:21:55,673 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=Reliance.NS | analysis_type=Option Chain Analysis | conclusion=BEARISH ❌
+2025-10-25 08:21:55,677 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=Reliance.NS | analysis_type=Sentiment Analysis
+2025-10-25 08:22:02,611 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=Reliance.NS | analysis_type=Sentiment Analysis | conclusion=BULLISH ✅
+2025-10-25 08:22:02,618 - main - INFO - [trace_action:59] - [ACTION] Starting analysis for stock | stock=HindUnilvr.NS
+2025-10-25 08:22:02,618 - main - DEBUG - [trace_step:67] - [STEP] Fetching stock data | stock=HindUnilvr.NS
+2025-10-25 08:22:02,625 - main - INFO - [trace_success:96] - [SUCCESS] Data fetched successfully | stock=HindUnilvr.NS | data_points=249
+2025-10-25 08:22:02,625 - main - DEBUG - [trace_step:67] - [STEP] Storing indicators | stock=HindUnilvr.NS
+2025-10-25 08:22:02,626 - main - INFO - [trace_success:96] - [SUCCESS] Indicators stored | stock=HindUnilvr.NS
+2025-10-25 08:22:02,627 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=HindUnilvr.NS | analysis_type=200 EMA Analysis
+2025-10-25 08:22:02,627 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=HindUnilvr.NS | analysis_type=200 EMA Analysis | conclusion=BULLISH ✅
+2025-10-25 08:22:02,627 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=HindUnilvr.NS | analysis_type=50 EMA Analysis
+2025-10-25 08:22:02,628 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=HindUnilvr.NS | analysis_type=50 EMA Analysis | conclusion=BEARISH ❌
+2025-10-25 08:22:02,628 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=HindUnilvr.NS | analysis_type=Compare DMA
+2025-10-25 08:22:02,628 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=HindUnilvr.NS | analysis_type=Compare DMA | conclusion=NEUTRAL ⚠️
+2025-10-25 08:22:02,629 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=HindUnilvr.NS | analysis_type=Volume Increase Analysis
+2025-10-25 08:22:02,629 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=HindUnilvr.NS | analysis_type=Volume Increase Analysis | conclusion=NEUTRAL ⚠️
+2025-10-25 08:22:02,629 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=HindUnilvr.NS | analysis_type=Option Chain Analysis
+2025-10-25 08:22:02,634 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=HindUnilvr.NS | analysis_type=Option Chain Analysis | conclusion=BEARISH ❌
+2025-10-25 08:22:02,636 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=HindUnilvr.NS | analysis_type=Sentiment Analysis
+2025-10-25 08:22:06,766 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=HindUnilvr.NS | analysis_type=Sentiment Analysis | conclusion=BULLISH ✅
+2025-10-25 08:22:06,771 - main - INFO - [trace_action:59] - [ACTION] Starting analysis for stock | stock=HDFCBANK.NS
+2025-10-25 08:22:06,771 - main - DEBUG - [trace_step:67] - [STEP] Fetching stock data | stock=HDFCBANK.NS
+2025-10-25 08:22:06,777 - main - INFO - [trace_success:96] - [SUCCESS] Data fetched successfully | stock=HDFCBANK.NS | data_points=254
+2025-10-25 08:22:06,777 - main - DEBUG - [trace_step:67] - [STEP] Storing indicators | stock=HDFCBANK.NS
+2025-10-25 08:22:06,777 - main - INFO - [trace_success:96] - [SUCCESS] Indicators stored | stock=HDFCBANK.NS
+2025-10-25 08:22:06,778 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=HDFCBANK.NS | analysis_type=200 EMA Analysis
+2025-10-25 08:22:06,778 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=HDFCBANK.NS | analysis_type=200 EMA Analysis | conclusion=BEARISH ❌
+2025-10-25 08:22:06,778 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=HDFCBANK.NS | analysis_type=50 EMA Analysis
+2025-10-25 08:22:06,778 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=HDFCBANK.NS | analysis_type=50 EMA Analysis | conclusion=BEARISH ❌
+2025-10-25 08:22:06,779 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=HDFCBANK.NS | analysis_type=Compare DMA
+2025-10-25 08:22:06,779 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=HDFCBANK.NS | analysis_type=Compare DMA | conclusion=BULLISH ✅
+2025-10-25 08:22:06,779 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=HDFCBANK.NS | analysis_type=Volume Increase Analysis
+2025-10-25 08:22:06,780 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=HDFCBANK.NS | analysis_type=Volume Increase Analysis | conclusion=NEUTRAL ⚠️
+2025-10-25 08:22:06,780 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=HDFCBANK.NS | analysis_type=Option Chain Analysis
+2025-10-25 08:22:06,784 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=HDFCBANK.NS | analysis_type=Option Chain Analysis | conclusion=BEARISH ❌
+2025-10-25 08:22:06,784 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=HDFCBANK.NS | analysis_type=Sentiment Analysis
+2025-10-25 08:22:10,736 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=HDFCBANK.NS | analysis_type=Sentiment Analysis | conclusion=BULLISH ✅
+2025-10-25 08:22:10,742 - main - INFO - [trace_action:59] - [ACTION] Starting analysis for stock | stock=BAJFINANCE.NS
+2025-10-25 08:22:10,742 - main - DEBUG - [trace_step:67] - [STEP] Fetching stock data | stock=BAJFINANCE.NS
+2025-10-25 08:22:10,748 - main - INFO - [trace_success:96] - [SUCCESS] Data fetched successfully | stock=BAJFINANCE.NS | data_points=255
+2025-10-25 08:22:10,748 - main - DEBUG - [trace_step:67] - [STEP] Storing indicators | stock=BAJFINANCE.NS
+2025-10-25 08:22:10,749 - main - INFO - [trace_success:96] - [SUCCESS] Indicators stored | stock=BAJFINANCE.NS
+2025-10-25 08:22:10,750 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=BAJFINANCE.NS | analysis_type=200 EMA Analysis
+2025-10-25 08:22:10,750 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=BAJFINANCE.NS | analysis_type=200 EMA Analysis | conclusion=BEARISH ❌
+2025-10-25 08:22:10,750 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=BAJFINANCE.NS | analysis_type=50 EMA Analysis
+2025-10-25 08:22:10,750 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=BAJFINANCE.NS | analysis_type=50 EMA Analysis | conclusion=BEARISH ❌
+2025-10-25 08:22:10,751 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=BAJFINANCE.NS | analysis_type=Compare DMA
+2025-10-25 08:22:10,751 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=BAJFINANCE.NS | analysis_type=Compare DMA | conclusion=BULLISH ✅
+2025-10-25 08:22:10,752 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=BAJFINANCE.NS | analysis_type=Volume Increase Analysis
+2025-10-25 08:22:10,752 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=BAJFINANCE.NS | analysis_type=Volume Increase Analysis | conclusion=NEUTRAL ⚠️
+2025-10-25 08:22:10,752 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=BAJFINANCE.NS | analysis_type=Option Chain Analysis
+2025-10-25 08:22:10,757 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=BAJFINANCE.NS | analysis_type=Option Chain Analysis | conclusion=BEARISH ❌
+2025-10-25 08:22:10,759 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=BAJFINANCE.NS | analysis_type=Sentiment Analysis
+2025-10-25 08:22:14,914 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=BAJFINANCE.NS | analysis_type=Sentiment Analysis | conclusion=BULLISH ✅
+2025-10-25 08:27:20,024 - main - INFO - [trace_action:59] - [ACTION] Main application starting | config_file=config.yaml | logging_level=DEBUG
+2025-10-25 08:27:20,025 - main - INFO - [trace_action:59] - [ACTION] Initializing StockAnalysisApp | 
+2025-10-25 08:27:20,025 - main - DEBUG - [trace_step:67] - [STEP] Creating PerceiveModule | 
+2025-10-25 08:27:20,025 - main - DEBUG - [trace_step:67] - [STEP] Creating MemoryModule | 
+2025-10-25 08:27:20,025 - main - DEBUG - [trace_step:67] - [STEP] Creating DecideModule | 
+2025-10-25 08:27:20,025 - main - DEBUG - [trace_step:67] - [STEP] Creating ActModule | 
+2025-10-25 08:27:20,025 - main - INFO - [trace_success:96] - [SUCCESS] StockAnalysisApp initialized | modules=['perceive', 'memory', 'decide', 'act']
+2025-10-25 08:27:22,852 - main - INFO - [trace_action:59] - [ACTION] Main application starting | config_file=config.yaml | logging_level=DEBUG
+2025-10-25 08:27:22,852 - main - INFO - [trace_action:59] - [ACTION] Initializing StockAnalysisApp | 
+2025-10-25 08:27:22,853 - main - DEBUG - [trace_step:67] - [STEP] Creating PerceiveModule | 
+2025-10-25 08:27:22,853 - main - DEBUG - [trace_step:67] - [STEP] Creating MemoryModule | 
+2025-10-25 08:27:22,853 - main - DEBUG - [trace_step:67] - [STEP] Creating DecideModule | 
+2025-10-25 08:27:22,854 - main - DEBUG - [trace_step:67] - [STEP] Creating ActModule | 
+2025-10-25 08:27:22,854 - main - INFO - [trace_success:96] - [SUCCESS] StockAnalysisApp initialized | modules=['perceive', 'memory', 'decide', 'act']
+2025-10-25 08:27:24,004 - main - INFO - [trace_action:59] - [ACTION] Main application starting | config_file=config.yaml | logging_level=DEBUG
+2025-10-25 08:27:24,004 - main - INFO - [trace_action:59] - [ACTION] Initializing StockAnalysisApp | 
+2025-10-25 08:27:24,005 - main - DEBUG - [trace_step:67] - [STEP] Creating PerceiveModule | 
+2025-10-25 08:27:24,005 - main - DEBUG - [trace_step:67] - [STEP] Creating MemoryModule | 
+2025-10-25 08:27:24,005 - main - DEBUG - [trace_step:67] - [STEP] Creating DecideModule | 
+2025-10-25 08:27:24,005 - main - DEBUG - [trace_step:67] - [STEP] Creating ActModule | 
+2025-10-25 08:27:24,005 - main - INFO - [trace_success:96] - [SUCCESS] StockAnalysisApp initialized | modules=['perceive', 'memory', 'decide', 'act']
+2025-10-25 08:27:25,834 - main - INFO - [trace_action:59] - [ACTION] Main application starting | config_file=config.yaml | logging_level=DEBUG
+2025-10-25 08:27:25,834 - main - INFO - [trace_action:59] - [ACTION] Initializing StockAnalysisApp | 
+2025-10-25 08:27:25,834 - main - DEBUG - [trace_step:67] - [STEP] Creating PerceiveModule | 
+2025-10-25 08:27:25,835 - main - DEBUG - [trace_step:67] - [STEP] Creating MemoryModule | 
+2025-10-25 08:27:25,835 - main - DEBUG - [trace_step:67] - [STEP] Creating DecideModule | 
+2025-10-25 08:27:25,835 - main - DEBUG - [trace_step:67] - [STEP] Creating ActModule | 
+2025-10-25 08:27:25,835 - main - INFO - [trace_success:96] - [SUCCESS] StockAnalysisApp initialized | modules=['perceive', 'memory', 'decide', 'act']
+2025-10-25 08:27:34,268 - main - INFO - [trace_action:59] - [ACTION] Main application starting | config_file=config.yaml | logging_level=DEBUG
+2025-10-25 08:27:34,273 - main - INFO - [trace_action:59] - [ACTION] Initializing StockAnalysisApp | 
+2025-10-25 08:27:34,274 - main - DEBUG - [trace_step:67] - [STEP] Creating PerceiveModule | 
+2025-10-25 08:27:34,275 - main - DEBUG - [trace_step:67] - [STEP] Creating MemoryModule | 
+2025-10-25 08:27:34,275 - main - DEBUG - [trace_step:67] - [STEP] Creating DecideModule | 
+2025-10-25 08:27:34,276 - main - DEBUG - [trace_step:67] - [STEP] Creating ActModule | 
+2025-10-25 08:27:34,280 - main - INFO - [trace_success:96] - [SUCCESS] StockAnalysisApp initialized | modules=['perceive', 'memory', 'decide', 'act']
+2025-10-25 08:27:36,196 - main - INFO - [trace_action:59] - [ACTION] Main application starting | config_file=config.yaml | logging_level=DEBUG
+2025-10-25 08:27:36,196 - main - INFO - [trace_action:59] - [ACTION] Initializing StockAnalysisApp | 
+2025-10-25 08:27:36,197 - main - DEBUG - [trace_step:67] - [STEP] Creating PerceiveModule | 
+2025-10-25 08:27:36,197 - main - DEBUG - [trace_step:67] - [STEP] Creating MemoryModule | 
+2025-10-25 08:27:36,197 - main - DEBUG - [trace_step:67] - [STEP] Creating DecideModule | 
+2025-10-25 08:27:36,197 - main - DEBUG - [trace_step:67] - [STEP] Creating ActModule | 
+2025-10-25 08:27:36,197 - main - INFO - [trace_success:96] - [SUCCESS] StockAnalysisApp initialized | modules=['perceive', 'memory', 'decide', 'act']
+2025-10-25 08:27:36,200 - main - INFO - [trace_action:59] - [ACTION] Starting analysis pipeline | stocks_count=1 | analysis_types_count=7
+2025-10-25 08:27:36,201 - main - DEBUG - [trace_step:67] - [STEP] Calculated total steps | total_steps=10
+2025-10-25 08:27:36,201 - main - INFO - [trace_action:59] - [ACTION] Starting analysis for stock | stock=Reliance.NS
+2025-10-25 08:27:36,201 - main - DEBUG - [trace_step:67] - [STEP] Fetching stock data | stock=Reliance.NS
+2025-10-25 08:27:36,233 - main - INFO - [trace_success:96] - [SUCCESS] Data fetched successfully | stock=Reliance.NS | data_points=254
+2025-10-25 08:27:36,233 - main - DEBUG - [trace_step:67] - [STEP] Storing indicators | stock=Reliance.NS
+2025-10-25 08:27:36,235 - main - INFO - [trace_success:96] - [SUCCESS] Indicators stored | stock=Reliance.NS
+2025-10-25 08:27:36,236 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=Reliance.NS | analysis_type=200 EMA Analysis
+2025-10-25 08:27:36,236 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=Reliance.NS | analysis_type=200 EMA Analysis | conclusion=BEARISH ❌
+2025-10-25 08:27:36,237 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=Reliance.NS | analysis_type=50 EMA Analysis
+2025-10-25 08:27:36,237 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=Reliance.NS | analysis_type=50 EMA Analysis | conclusion=BULLISH ✅
+2025-10-25 08:27:36,238 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=Reliance.NS | analysis_type=Compare DMA
+2025-10-25 08:27:36,238 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=Reliance.NS | analysis_type=Compare DMA | conclusion=NEUTRAL ⚠️
+2025-10-25 08:27:36,239 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=Reliance.NS | analysis_type=Volume Increase Analysis
+2025-10-25 08:27:36,239 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=Reliance.NS | analysis_type=Volume Increase Analysis | conclusion=NEUTRAL ⚠️
+2025-10-25 08:27:36,240 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=Reliance.NS | analysis_type=Option Chain Analysis
+2025-10-25 08:27:36,247 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=Reliance.NS | analysis_type=Option Chain Analysis | conclusion=BEARISH ❌
+2025-10-25 08:27:36,248 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=Reliance.NS | analysis_type=Trend Analysis (ADX)
+2025-10-25 08:27:36,249 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=Reliance.NS | analysis_type=Trend Analysis (ADX) | conclusion=BULLISH ✅
+2025-10-25 08:27:36,249 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=Reliance.NS | analysis_type=Sentiment Analysis
+2025-10-25 08:27:40,000 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=Reliance.NS | analysis_type=Sentiment Analysis | conclusion=BULLISH ✅
+2025-10-25 08:32:27,654 - main - INFO - [trace_action:59] - [ACTION] Main application starting | config_file=config.yaml | logging_level=DEBUG
+2025-10-25 08:32:27,655 - main - INFO - [trace_action:59] - [ACTION] Initializing StockAnalysisApp | 
+2025-10-25 08:32:27,655 - main - DEBUG - [trace_step:67] - [STEP] Creating PerceiveModule | 
+2025-10-25 08:32:27,655 - main - DEBUG - [trace_step:67] - [STEP] Creating MemoryModule | 
+2025-10-25 08:32:27,655 - main - DEBUG - [trace_step:67] - [STEP] Creating DecideModule | 
+2025-10-25 08:32:27,655 - main - DEBUG - [trace_step:67] - [STEP] Creating ActModule | 
+2025-10-25 08:32:27,655 - main - INFO - [trace_success:96] - [SUCCESS] StockAnalysisApp initialized | modules=['perceive', 'memory', 'decide', 'act']
+2025-10-25 08:32:37,207 - main - INFO - [trace_action:59] - [ACTION] Main application starting | config_file=config.yaml | logging_level=DEBUG
+2025-10-25 08:32:37,208 - main - INFO - [trace_action:59] - [ACTION] Initializing StockAnalysisApp | 
+2025-10-25 08:32:37,209 - main - DEBUG - [trace_step:67] - [STEP] Creating PerceiveModule | 
+2025-10-25 08:32:37,209 - main - DEBUG - [trace_step:67] - [STEP] Creating MemoryModule | 
+2025-10-25 08:32:37,209 - main - DEBUG - [trace_step:67] - [STEP] Creating DecideModule | 
+2025-10-25 08:32:37,209 - main - DEBUG - [trace_step:67] - [STEP] Creating ActModule | 
+2025-10-25 08:32:37,209 - main - INFO - [trace_success:96] - [SUCCESS] StockAnalysisApp initialized | modules=['perceive', 'memory', 'decide', 'act']
+2025-10-25 08:32:37,216 - main - INFO - [trace_action:59] - [ACTION] Starting analysis pipeline | stocks_count=5 | analysis_types_count=7
+2025-10-25 08:32:37,217 - main - DEBUG - [trace_step:67] - [STEP] Calculated total steps | total_steps=46
+2025-10-25 08:32:37,217 - main - INFO - [trace_action:59] - [ACTION] Starting analysis for stock | stock=Reliance.NS
+2025-10-25 08:32:37,218 - main - DEBUG - [trace_step:67] - [STEP] Fetching stock data | stock=Reliance.NS
+2025-10-25 08:32:37,252 - main - INFO - [trace_success:96] - [SUCCESS] Data fetched successfully | stock=Reliance.NS | data_points=254
+2025-10-25 08:32:37,252 - main - DEBUG - [trace_step:67] - [STEP] Storing indicators | stock=Reliance.NS
+2025-10-25 08:32:37,253 - main - INFO - [trace_success:96] - [SUCCESS] Indicators stored | stock=Reliance.NS
+2025-10-25 08:32:37,254 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=Reliance.NS | analysis_type=200 EMA Analysis
+2025-10-25 08:32:37,254 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=Reliance.NS | analysis_type=200 EMA Analysis | conclusion=BEARISH ❌
+2025-10-25 08:32:37,255 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=Reliance.NS | analysis_type=50 EMA Analysis
+2025-10-25 08:32:37,255 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=Reliance.NS | analysis_type=50 EMA Analysis | conclusion=BULLISH ✅
+2025-10-25 08:32:37,256 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=Reliance.NS | analysis_type=Compare DMA
+2025-10-25 08:32:37,256 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=Reliance.NS | analysis_type=Compare DMA | conclusion=NEUTRAL ⚠️
+2025-10-25 08:32:37,266 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=Reliance.NS | analysis_type=Volume Increase Analysis
+2025-10-25 08:32:37,266 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=Reliance.NS | analysis_type=Volume Increase Analysis | conclusion=NEUTRAL ⚠️
+2025-10-25 08:32:37,268 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=Reliance.NS | analysis_type=Option Chain Analysis
+2025-10-25 08:32:37,289 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=Reliance.NS | analysis_type=Option Chain Analysis | conclusion=BEARISH ❌
+2025-10-25 08:32:37,290 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=Reliance.NS | analysis_type=Trend Analysis (ADX)
+2025-10-25 08:32:37,290 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=Reliance.NS | analysis_type=Trend Analysis (ADX) | conclusion=BULLISH ✅
+2025-10-25 08:32:37,292 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=Reliance.NS | analysis_type=Sentiment Analysis
+2025-10-25 08:32:41,395 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=Reliance.NS | analysis_type=Sentiment Analysis | conclusion=BULLISH ✅
+2025-10-25 08:32:41,405 - main - INFO - [trace_action:59] - [ACTION] Starting analysis for stock | stock=Infy.NS
+2025-10-25 08:32:41,405 - main - DEBUG - [trace_step:67] - [STEP] Fetching stock data | stock=Infy.NS
+2025-10-25 08:32:41,412 - main - INFO - [trace_success:96] - [SUCCESS] Data fetched successfully | stock=Infy.NS | data_points=257
+2025-10-25 08:32:41,412 - main - DEBUG - [trace_step:67] - [STEP] Storing indicators | stock=Infy.NS
+2025-10-25 08:32:41,412 - main - INFO - [trace_success:96] - [SUCCESS] Indicators stored | stock=Infy.NS
+2025-10-25 08:32:41,413 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=Infy.NS | analysis_type=200 EMA Analysis
+2025-10-25 08:32:41,413 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=Infy.NS | analysis_type=200 EMA Analysis | conclusion=BEARISH ❌
+2025-10-25 08:32:41,413 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=Infy.NS | analysis_type=50 EMA Analysis
+2025-10-25 08:32:41,414 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=Infy.NS | analysis_type=50 EMA Analysis | conclusion=BULLISH ✅
+2025-10-25 08:32:41,414 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=Infy.NS | analysis_type=Compare DMA
+2025-10-25 08:32:41,414 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=Infy.NS | analysis_type=Compare DMA | conclusion=NEUTRAL ⚠️
+2025-10-25 08:32:41,415 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=Infy.NS | analysis_type=Volume Increase Analysis
+2025-10-25 08:32:41,415 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=Infy.NS | analysis_type=Volume Increase Analysis | conclusion=NEUTRAL ⚠️
+2025-10-25 08:32:41,415 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=Infy.NS | analysis_type=Option Chain Analysis
+2025-10-25 08:32:41,462 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=Infy.NS | analysis_type=Option Chain Analysis | conclusion=BEARISH ❌
+2025-10-25 08:32:41,470 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=Infy.NS | analysis_type=Trend Analysis (ADX)
+2025-10-25 08:32:41,471 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=Infy.NS | analysis_type=Trend Analysis (ADX) | conclusion=NEUTRAL ⚠️
+2025-10-25 08:32:41,472 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=Infy.NS | analysis_type=Sentiment Analysis
+2025-10-25 08:32:45,432 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=Infy.NS | analysis_type=Sentiment Analysis | conclusion=BULLISH ✅
+2025-10-25 08:32:45,440 - main - INFO - [trace_action:59] - [ACTION] Starting analysis for stock | stock=HindUnilvr.NS
+2025-10-25 08:32:45,441 - main - DEBUG - [trace_step:67] - [STEP] Fetching stock data | stock=HindUnilvr.NS
+2025-10-25 08:32:45,448 - main - INFO - [trace_success:96] - [SUCCESS] Data fetched successfully | stock=HindUnilvr.NS | data_points=249
+2025-10-25 08:32:45,448 - main - DEBUG - [trace_step:67] - [STEP] Storing indicators | stock=HindUnilvr.NS
+2025-10-25 08:32:45,449 - main - INFO - [trace_success:96] - [SUCCESS] Indicators stored | stock=HindUnilvr.NS
+2025-10-25 08:32:45,449 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=HindUnilvr.NS | analysis_type=200 EMA Analysis
+2025-10-25 08:32:45,450 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=HindUnilvr.NS | analysis_type=200 EMA Analysis | conclusion=BULLISH ✅
+2025-10-25 08:32:45,450 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=HindUnilvr.NS | analysis_type=50 EMA Analysis
+2025-10-25 08:32:45,450 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=HindUnilvr.NS | analysis_type=50 EMA Analysis | conclusion=BEARISH ❌
+2025-10-25 08:32:45,451 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=HindUnilvr.NS | analysis_type=Compare DMA
+2025-10-25 08:32:45,451 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=HindUnilvr.NS | analysis_type=Compare DMA | conclusion=NEUTRAL ⚠️
+2025-10-25 08:32:45,451 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=HindUnilvr.NS | analysis_type=Volume Increase Analysis
+2025-10-25 08:32:45,452 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=HindUnilvr.NS | analysis_type=Volume Increase Analysis | conclusion=NEUTRAL ⚠️
+2025-10-25 08:32:45,452 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=HindUnilvr.NS | analysis_type=Option Chain Analysis
+2025-10-25 08:32:45,462 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=HindUnilvr.NS | analysis_type=Option Chain Analysis | conclusion=BEARISH ❌
+2025-10-25 08:32:45,464 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=HindUnilvr.NS | analysis_type=Trend Analysis (ADX)
+2025-10-25 08:32:45,465 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=HindUnilvr.NS | analysis_type=Trend Analysis (ADX) | conclusion=BEARISH ❌
+2025-10-25 08:32:45,466 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=HindUnilvr.NS | analysis_type=Sentiment Analysis
+2025-10-25 08:32:49,326 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=HindUnilvr.NS | analysis_type=Sentiment Analysis | conclusion=BULLISH ✅
+2025-10-25 08:32:49,335 - main - INFO - [trace_action:59] - [ACTION] Starting analysis for stock | stock=HDFCBANK.NS
+2025-10-25 08:32:49,336 - main - DEBUG - [trace_step:67] - [STEP] Fetching stock data | stock=HDFCBANK.NS
+2025-10-25 08:32:49,342 - main - INFO - [trace_success:96] - [SUCCESS] Data fetched successfully | stock=HDFCBANK.NS | data_points=254
+2025-10-25 08:32:49,342 - main - DEBUG - [trace_step:67] - [STEP] Storing indicators | stock=HDFCBANK.NS
+2025-10-25 08:32:49,343 - main - INFO - [trace_success:96] - [SUCCESS] Indicators stored | stock=HDFCBANK.NS
+2025-10-25 08:32:49,343 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=HDFCBANK.NS | analysis_type=200 EMA Analysis
+2025-10-25 08:32:49,343 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=HDFCBANK.NS | analysis_type=200 EMA Analysis | conclusion=BEARISH ❌
+2025-10-25 08:32:49,343 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=HDFCBANK.NS | analysis_type=50 EMA Analysis
+2025-10-25 08:32:49,344 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=HDFCBANK.NS | analysis_type=50 EMA Analysis | conclusion=BEARISH ❌
+2025-10-25 08:32:49,344 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=HDFCBANK.NS | analysis_type=Compare DMA
+2025-10-25 08:32:49,344 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=HDFCBANK.NS | analysis_type=Compare DMA | conclusion=BULLISH ✅
+2025-10-25 08:32:49,345 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=HDFCBANK.NS | analysis_type=Volume Increase Analysis
+2025-10-25 08:32:49,345 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=HDFCBANK.NS | analysis_type=Volume Increase Analysis | conclusion=NEUTRAL ⚠️
+2025-10-25 08:32:49,345 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=HDFCBANK.NS | analysis_type=Option Chain Analysis
+2025-10-25 08:32:49,351 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=HDFCBANK.NS | analysis_type=Option Chain Analysis | conclusion=BEARISH ❌
+2025-10-25 08:32:49,353 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=HDFCBANK.NS | analysis_type=Trend Analysis (ADX)
+2025-10-25 08:32:49,353 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=HDFCBANK.NS | analysis_type=Trend Analysis (ADX) | conclusion=BEARISH ❌
+2025-10-25 08:32:49,354 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=HDFCBANK.NS | analysis_type=Sentiment Analysis
+2025-10-25 08:32:52,909 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=HDFCBANK.NS | analysis_type=Sentiment Analysis | conclusion=BULLISH ✅
+2025-10-25 08:32:52,917 - main - INFO - [trace_action:59] - [ACTION] Starting analysis for stock | stock=BAJFINANCE.NS
+2025-10-25 08:32:52,917 - main - DEBUG - [trace_step:67] - [STEP] Fetching stock data | stock=BAJFINANCE.NS
+2025-10-25 08:32:52,923 - main - INFO - [trace_success:96] - [SUCCESS] Data fetched successfully | stock=BAJFINANCE.NS | data_points=255
+2025-10-25 08:32:52,924 - main - DEBUG - [trace_step:67] - [STEP] Storing indicators | stock=BAJFINANCE.NS
+2025-10-25 08:32:52,924 - main - INFO - [trace_success:96] - [SUCCESS] Indicators stored | stock=BAJFINANCE.NS
+2025-10-25 08:32:52,924 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=BAJFINANCE.NS | analysis_type=200 EMA Analysis
+2025-10-25 08:32:52,925 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=BAJFINANCE.NS | analysis_type=200 EMA Analysis | conclusion=BEARISH ❌
+2025-10-25 08:32:52,925 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=BAJFINANCE.NS | analysis_type=50 EMA Analysis
+2025-10-25 08:32:52,926 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=BAJFINANCE.NS | analysis_type=50 EMA Analysis | conclusion=BEARISH ❌
+2025-10-25 08:32:52,926 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=BAJFINANCE.NS | analysis_type=Compare DMA
+2025-10-25 08:32:52,926 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=BAJFINANCE.NS | analysis_type=Compare DMA | conclusion=BULLISH ✅
+2025-10-25 08:32:52,926 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=BAJFINANCE.NS | analysis_type=Volume Increase Analysis
+2025-10-25 08:32:52,927 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=BAJFINANCE.NS | analysis_type=Volume Increase Analysis | conclusion=NEUTRAL ⚠️
+2025-10-25 08:32:52,927 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=BAJFINANCE.NS | analysis_type=Option Chain Analysis
+2025-10-25 08:32:52,936 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=BAJFINANCE.NS | analysis_type=Option Chain Analysis | conclusion=BEARISH ❌
+2025-10-25 08:32:52,939 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=BAJFINANCE.NS | analysis_type=Trend Analysis (ADX)
+2025-10-25 08:32:52,940 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=BAJFINANCE.NS | analysis_type=Trend Analysis (ADX) | conclusion=BEARISH ❌
+2025-10-25 08:32:52,940 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=BAJFINANCE.NS | analysis_type=Sentiment Analysis
+2025-10-25 08:32:57,039 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=BAJFINANCE.NS | analysis_type=Sentiment Analysis | conclusion=BULLISH ✅
+2025-10-25 08:33:38,681 - main - INFO - [trace_action:59] - [ACTION] Main application starting | config_file=config.yaml | logging_level=DEBUG
+2025-10-25 08:33:38,682 - main - INFO - [trace_action:59] - [ACTION] Initializing StockAnalysisApp | 
+2025-10-25 08:33:38,682 - main - DEBUG - [trace_step:67] - [STEP] Creating PerceiveModule | 
+2025-10-25 08:33:38,682 - main - DEBUG - [trace_step:67] - [STEP] Creating MemoryModule | 
+2025-10-25 08:33:38,682 - main - DEBUG - [trace_step:67] - [STEP] Creating DecideModule | 
+2025-10-25 08:33:38,682 - main - DEBUG - [trace_step:67] - [STEP] Creating ActModule | 
+2025-10-25 08:33:38,682 - main - INFO - [trace_success:96] - [SUCCESS] StockAnalysisApp initialized | modules=['perceive', 'memory', 'decide', 'act']
+2025-10-25 08:34:43,400 - main - INFO - [trace_action:59] - [ACTION] Main application starting | config_file=config.yaml | logging_level=DEBUG
+2025-10-25 08:34:43,405 - main - INFO - [trace_action:59] - [ACTION] Initializing StockAnalysisApp | 
+2025-10-25 08:34:43,407 - main - DEBUG - [trace_step:67] - [STEP] Creating PerceiveModule | 
+2025-10-25 08:34:43,409 - main - DEBUG - [trace_step:67] - [STEP] Creating MemoryModule | 
+2025-10-25 08:34:43,411 - main - DEBUG - [trace_step:67] - [STEP] Creating DecideModule | 
+2025-10-25 08:34:43,411 - main - DEBUG - [trace_step:67] - [STEP] Creating ActModule | 
+2025-10-25 08:34:43,415 - main - INFO - [trace_success:96] - [SUCCESS] StockAnalysisApp initialized | modules=['perceive', 'memory', 'decide', 'act']
+2025-10-25 08:35:28,731 - main - INFO - [trace_action:59] - [ACTION] Main application starting | config_file=config.yaml | logging_level=DEBUG
+2025-10-25 08:35:28,733 - main - INFO - [trace_action:59] - [ACTION] Initializing StockAnalysisApp | 
+2025-10-25 08:35:28,733 - main - DEBUG - [trace_step:67] - [STEP] Creating PerceiveModule | 
+2025-10-25 08:35:28,735 - main - DEBUG - [trace_step:67] - [STEP] Creating MemoryModule | 
+2025-10-25 08:35:28,735 - main - DEBUG - [trace_step:67] - [STEP] Creating DecideModule | 
+2025-10-25 08:35:28,736 - main - DEBUG - [trace_step:67] - [STEP] Creating ActModule | 
+2025-10-25 08:35:28,737 - main - INFO - [trace_success:96] - [SUCCESS] StockAnalysisApp initialized | modules=['perceive', 'memory', 'decide', 'act']
+2025-10-25 08:36:18,258 - main - INFO - [trace_action:59] - [ACTION] Main application starting | config_file=config.yaml | logging_level=DEBUG
+2025-10-25 08:36:18,260 - main - INFO - [trace_action:59] - [ACTION] Initializing StockAnalysisApp | 
+2025-10-25 08:36:18,260 - main - DEBUG - [trace_step:67] - [STEP] Creating PerceiveModule | 
+2025-10-25 08:36:18,261 - main - DEBUG - [trace_step:67] - [STEP] Creating MemoryModule | 
+2025-10-25 08:36:18,261 - main - DEBUG - [trace_step:67] - [STEP] Creating DecideModule | 
+2025-10-25 08:36:18,261 - main - DEBUG - [trace_step:67] - [STEP] Creating ActModule | 
+2025-10-25 08:36:18,262 - main - INFO - [trace_success:96] - [SUCCESS] StockAnalysisApp initialized | modules=['perceive', 'memory', 'decide', 'act']
+2025-10-25 08:36:18,267 - main - INFO - [trace_action:59] - [ACTION] Starting analysis pipeline | stocks_count=4 | analysis_types_count=6
+2025-10-25 08:36:18,268 - main - DEBUG - [trace_step:67] - [STEP] Calculated total steps | total_steps=33
+2025-10-25 08:36:18,269 - main - INFO - [trace_action:59] - [ACTION] Starting analysis for stock | stock=Reliance.NS
+2025-10-25 08:36:18,270 - main - DEBUG - [trace_step:67] - [STEP] Fetching stock data | stock=Reliance.NS
+2025-10-25 08:36:18,304 - main - INFO - [trace_success:96] - [SUCCESS] Data fetched successfully | stock=Reliance.NS | data_points=254
+2025-10-25 08:36:18,305 - main - DEBUG - [trace_step:67] - [STEP] Storing indicators | stock=Reliance.NS
+2025-10-25 08:36:18,307 - main - INFO - [trace_success:96] - [SUCCESS] Indicators stored | stock=Reliance.NS
+2025-10-25 08:36:18,310 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=Reliance.NS | analysis_type=200 EMA Analysis
+2025-10-25 08:36:18,311 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=Reliance.NS | analysis_type=200 EMA Analysis | conclusion=BEARISH ❌
+2025-10-25 08:36:18,315 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=Reliance.NS | analysis_type=50 EMA Analysis
+2025-10-25 08:36:18,316 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=Reliance.NS | analysis_type=50 EMA Analysis | conclusion=BULLISH ✅
+2025-10-25 08:36:18,324 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=Reliance.NS | analysis_type=Compare DMA
+2025-10-25 08:36:18,325 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=Reliance.NS | analysis_type=Compare DMA | conclusion=NEUTRAL ⚠️
+2025-10-25 08:36:18,329 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=Reliance.NS | analysis_type=Option Chain Analysis
+2025-10-25 08:36:18,346 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=Reliance.NS | analysis_type=Option Chain Analysis | conclusion=BEARISH ❌
+2025-10-25 08:36:18,347 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=Reliance.NS | analysis_type=Trend Analysis (ADX)
+2025-10-25 08:36:18,347 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=Reliance.NS | analysis_type=Trend Analysis (ADX) | conclusion=BULLISH ✅
+2025-10-25 08:36:18,348 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=Reliance.NS | analysis_type=Sentiment Analysis
+2025-10-25 08:36:22,371 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=Reliance.NS | analysis_type=Sentiment Analysis | conclusion=BULLISH ✅
+2025-10-25 08:36:22,380 - main - INFO - [trace_action:59] - [ACTION] Starting analysis for stock | stock=Infy.NS
+2025-10-25 08:36:22,380 - main - DEBUG - [trace_step:67] - [STEP] Fetching stock data | stock=Infy.NS
+2025-10-25 08:36:22,386 - main - INFO - [trace_success:96] - [SUCCESS] Data fetched successfully | stock=Infy.NS | data_points=257
+2025-10-25 08:36:22,386 - main - DEBUG - [trace_step:67] - [STEP] Storing indicators | stock=Infy.NS
+2025-10-25 08:36:22,387 - main - INFO - [trace_success:96] - [SUCCESS] Indicators stored | stock=Infy.NS
+2025-10-25 08:36:22,388 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=Infy.NS | analysis_type=200 EMA Analysis
+2025-10-25 08:36:22,388 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=Infy.NS | analysis_type=200 EMA Analysis | conclusion=BEARISH ❌
+2025-10-25 08:36:22,388 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=Infy.NS | analysis_type=50 EMA Analysis
+2025-10-25 08:36:22,388 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=Infy.NS | analysis_type=50 EMA Analysis | conclusion=BULLISH ✅
+2025-10-25 08:36:22,389 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=Infy.NS | analysis_type=Compare DMA
+2025-10-25 08:36:22,389 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=Infy.NS | analysis_type=Compare DMA | conclusion=NEUTRAL ⚠️
+2025-10-25 08:36:22,389 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=Infy.NS | analysis_type=Option Chain Analysis
+2025-10-25 08:36:22,393 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=Infy.NS | analysis_type=Option Chain Analysis | conclusion=BEARISH ❌
+2025-10-25 08:36:22,395 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=Infy.NS | analysis_type=Trend Analysis (ADX)
+2025-10-25 08:36:22,395 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=Infy.NS | analysis_type=Trend Analysis (ADX) | conclusion=NEUTRAL ⚠️
+2025-10-25 08:36:22,396 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=Infy.NS | analysis_type=Sentiment Analysis
+2025-10-25 08:36:26,322 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=Infy.NS | analysis_type=Sentiment Analysis | conclusion=BULLISH ✅
+2025-10-25 08:36:26,332 - main - INFO - [trace_action:59] - [ACTION] Starting analysis for stock | stock=HindUnilvr.NS
+2025-10-25 08:36:26,332 - main - DEBUG - [trace_step:67] - [STEP] Fetching stock data | stock=HindUnilvr.NS
+2025-10-25 08:36:26,342 - main - INFO - [trace_success:96] - [SUCCESS] Data fetched successfully | stock=HindUnilvr.NS | data_points=249
+2025-10-25 08:36:26,342 - main - DEBUG - [trace_step:67] - [STEP] Storing indicators | stock=HindUnilvr.NS
+2025-10-25 08:36:26,343 - main - INFO - [trace_success:96] - [SUCCESS] Indicators stored | stock=HindUnilvr.NS
+2025-10-25 08:36:26,345 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=HindUnilvr.NS | analysis_type=200 EMA Analysis
+2025-10-25 08:36:26,346 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=HindUnilvr.NS | analysis_type=200 EMA Analysis | conclusion=BULLISH ✅
+2025-10-25 08:36:26,347 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=HindUnilvr.NS | analysis_type=50 EMA Analysis
+2025-10-25 08:36:26,347 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=HindUnilvr.NS | analysis_type=50 EMA Analysis | conclusion=BEARISH ❌
+2025-10-25 08:36:26,347 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=HindUnilvr.NS | analysis_type=Compare DMA
+2025-10-25 08:36:26,347 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=HindUnilvr.NS | analysis_type=Compare DMA | conclusion=NEUTRAL ⚠️
+2025-10-25 08:36:26,348 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=HindUnilvr.NS | analysis_type=Option Chain Analysis
+2025-10-25 08:36:26,354 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=HindUnilvr.NS | analysis_type=Option Chain Analysis | conclusion=BEARISH ❌
+2025-10-25 08:36:26,355 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=HindUnilvr.NS | analysis_type=Trend Analysis (ADX)
+2025-10-25 08:36:26,355 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=HindUnilvr.NS | analysis_type=Trend Analysis (ADX) | conclusion=BEARISH ❌
+2025-10-25 08:36:26,355 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=HindUnilvr.NS | analysis_type=Sentiment Analysis
+2025-10-25 08:36:30,219 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=HindUnilvr.NS | analysis_type=Sentiment Analysis | conclusion=BULLISH ✅
+2025-10-25 08:36:30,227 - main - INFO - [trace_action:59] - [ACTION] Starting analysis for stock | stock=BAJFINANCE.NS
+2025-10-25 08:36:30,227 - main - DEBUG - [trace_step:67] - [STEP] Fetching stock data | stock=BAJFINANCE.NS
+2025-10-25 08:36:30,233 - main - INFO - [trace_success:96] - [SUCCESS] Data fetched successfully | stock=BAJFINANCE.NS | data_points=255
+2025-10-25 08:36:30,233 - main - DEBUG - [trace_step:67] - [STEP] Storing indicators | stock=BAJFINANCE.NS
+2025-10-25 08:36:30,234 - main - INFO - [trace_success:96] - [SUCCESS] Indicators stored | stock=BAJFINANCE.NS
+2025-10-25 08:36:30,234 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=BAJFINANCE.NS | analysis_type=200 EMA Analysis
+2025-10-25 08:36:30,234 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=BAJFINANCE.NS | analysis_type=200 EMA Analysis | conclusion=BEARISH ❌
+2025-10-25 08:36:30,235 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=BAJFINANCE.NS | analysis_type=50 EMA Analysis
+2025-10-25 08:36:30,235 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=BAJFINANCE.NS | analysis_type=50 EMA Analysis | conclusion=BEARISH ❌
+2025-10-25 08:36:30,235 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=BAJFINANCE.NS | analysis_type=Compare DMA
+2025-10-25 08:36:30,235 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=BAJFINANCE.NS | analysis_type=Compare DMA | conclusion=BULLISH ✅
+2025-10-25 08:36:30,236 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=BAJFINANCE.NS | analysis_type=Option Chain Analysis
+2025-10-25 08:36:30,240 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=BAJFINANCE.NS | analysis_type=Option Chain Analysis | conclusion=BEARISH ❌
+2025-10-25 08:36:30,241 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=BAJFINANCE.NS | analysis_type=Trend Analysis (ADX)
+2025-10-25 08:36:30,241 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=BAJFINANCE.NS | analysis_type=Trend Analysis (ADX) | conclusion=BEARISH ❌
+2025-10-25 08:36:30,241 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=BAJFINANCE.NS | analysis_type=Sentiment Analysis
+2025-10-25 08:36:34,546 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=BAJFINANCE.NS | analysis_type=Sentiment Analysis | conclusion=BULLISH ✅
+2025-10-25 08:42:31,673 - main - INFO - [trace_action:59] - [ACTION] Main application starting | config_file=config.yaml | logging_level=DEBUG
+2025-10-25 08:42:31,674 - main - INFO - [trace_action:59] - [ACTION] Initializing StockAnalysisApp | 
+2025-10-25 08:42:31,674 - main - DEBUG - [trace_step:67] - [STEP] Creating PerceiveModule | 
+2025-10-25 08:42:31,674 - main - DEBUG - [trace_step:67] - [STEP] Creating MemoryModule | 
+2025-10-25 08:42:31,674 - main - DEBUG - [trace_step:67] - [STEP] Creating DecideModule | 
+2025-10-25 08:42:31,674 - main - DEBUG - [trace_step:67] - [STEP] Creating ActModule | 
+2025-10-25 08:42:31,675 - main - INFO - [trace_success:96] - [SUCCESS] StockAnalysisApp initialized | modules=['perceive', 'memory', 'decide', 'act']
+2025-10-25 08:43:37,746 - main - INFO - [trace_action:59] - [ACTION] Main application starting | config_file=config.yaml | logging_level=DEBUG
+2025-10-25 08:43:37,747 - main - INFO - [trace_action:59] - [ACTION] Initializing StockAnalysisApp | 
+2025-10-25 08:43:37,747 - main - DEBUG - [trace_step:67] - [STEP] Creating PerceiveModule | 
+2025-10-25 08:43:37,747 - main - DEBUG - [trace_step:67] - [STEP] Creating MemoryModule | 
+2025-10-25 08:43:37,748 - main - DEBUG - [trace_step:67] - [STEP] Creating DecideModule | 
+2025-10-25 08:43:37,748 - main - DEBUG - [trace_step:67] - [STEP] Creating ActModule | 
+2025-10-25 08:43:37,749 - main - INFO - [trace_success:96] - [SUCCESS] StockAnalysisApp initialized | modules=['perceive', 'memory', 'decide', 'act']
+2025-10-25 08:44:09,795 - main - INFO - [trace_action:59] - [ACTION] Main application starting | config_file=config.yaml | logging_level=DEBUG
+2025-10-25 08:44:09,797 - main - INFO - [trace_action:59] - [ACTION] Initializing StockAnalysisApp | 
+2025-10-25 08:44:09,797 - main - DEBUG - [trace_step:67] - [STEP] Creating PerceiveModule | 
+2025-10-25 08:44:09,797 - main - DEBUG - [trace_step:67] - [STEP] Creating MemoryModule | 
+2025-10-25 08:44:09,797 - main - DEBUG - [trace_step:67] - [STEP] Creating DecideModule | 
+2025-10-25 08:44:09,797 - main - DEBUG - [trace_step:67] - [STEP] Creating ActModule | 
+2025-10-25 08:44:09,798 - main - INFO - [trace_success:96] - [SUCCESS] StockAnalysisApp initialized | modules=['perceive', 'memory', 'decide', 'act']
+2025-10-25 08:44:20,059 - main - INFO - [trace_action:59] - [ACTION] Main application starting | config_file=config.yaml | logging_level=DEBUG
+2025-10-25 08:44:20,060 - main - INFO - [trace_action:59] - [ACTION] Initializing StockAnalysisApp | 
+2025-10-25 08:44:20,060 - main - DEBUG - [trace_step:67] - [STEP] Creating PerceiveModule | 
+2025-10-25 08:44:20,061 - main - DEBUG - [trace_step:67] - [STEP] Creating MemoryModule | 
+2025-10-25 08:44:20,061 - main - DEBUG - [trace_step:67] - [STEP] Creating DecideModule | 
+2025-10-25 08:44:20,061 - main - DEBUG - [trace_step:67] - [STEP] Creating ActModule | 
+2025-10-25 08:44:20,061 - main - INFO - [trace_success:96] - [SUCCESS] StockAnalysisApp initialized | modules=['perceive', 'memory', 'decide', 'act']
+2025-10-25 08:44:20,068 - main - INFO - [trace_action:59] - [ACTION] Starting analysis pipeline | stocks_count=4 | analysis_types_count=6
+2025-10-25 08:44:20,070 - main - DEBUG - [trace_step:67] - [STEP] Calculated total steps | total_steps=33
+2025-10-25 08:44:20,071 - main - INFO - [trace_action:59] - [ACTION] Starting analysis for stock | stock=Reliance.NS
+2025-10-25 08:44:20,072 - main - DEBUG - [trace_step:67] - [STEP] Fetching stock data | stock=Reliance.NS
+2025-10-25 08:44:20,096 - main - INFO - [trace_success:96] - [SUCCESS] Data fetched successfully | stock=Reliance.NS | data_points=254
+2025-10-25 08:44:20,096 - main - DEBUG - [trace_step:67] - [STEP] Storing indicators | stock=Reliance.NS
+2025-10-25 08:44:20,098 - main - INFO - [trace_success:96] - [SUCCESS] Indicators stored | stock=Reliance.NS
+2025-10-25 08:44:20,099 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=Reliance.NS | analysis_type=200 EMA Analysis
+2025-10-25 08:44:20,100 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=Reliance.NS | analysis_type=200 EMA Analysis | conclusion=BEARISH ❌
+2025-10-25 08:44:20,102 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=Reliance.NS | analysis_type=50 EMA Analysis
+2025-10-25 08:44:20,103 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=Reliance.NS | analysis_type=50 EMA Analysis | conclusion=BULLISH ✅
+2025-10-25 08:44:20,105 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=Reliance.NS | analysis_type=Compare DMA
+2025-10-25 08:44:20,106 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=Reliance.NS | analysis_type=Compare DMA | conclusion=NEUTRAL ⚠️
+2025-10-25 08:44:20,111 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=Reliance.NS | analysis_type=Volume Increase Analysis
+2025-10-25 08:44:20,113 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=Reliance.NS | analysis_type=Volume Increase Analysis | conclusion=NEUTRAL ⚠️
+2025-10-25 08:44:20,116 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=Reliance.NS | analysis_type=Option Chain Analysis
+2025-10-25 08:44:20,141 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=Reliance.NS | analysis_type=Option Chain Analysis | conclusion=BEARISH ❌
+2025-10-25 08:44:20,145 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=Reliance.NS | analysis_type=Sentiment Analysis
+2025-10-25 08:44:24,421 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=Reliance.NS | analysis_type=Sentiment Analysis | conclusion=BULLISH ✅
+2025-10-25 08:44:24,430 - main - INFO - [trace_action:59] - [ACTION] Starting analysis for stock | stock=Infy.NS
+2025-10-25 08:44:24,430 - main - DEBUG - [trace_step:67] - [STEP] Fetching stock data | stock=Infy.NS
+2025-10-25 08:44:24,437 - main - INFO - [trace_success:96] - [SUCCESS] Data fetched successfully | stock=Infy.NS | data_points=257
+2025-10-25 08:44:24,437 - main - DEBUG - [trace_step:67] - [STEP] Storing indicators | stock=Infy.NS
+2025-10-25 08:44:24,438 - main - INFO - [trace_success:96] - [SUCCESS] Indicators stored | stock=Infy.NS
+2025-10-25 08:44:24,438 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=Infy.NS | analysis_type=200 EMA Analysis
+2025-10-25 08:44:24,438 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=Infy.NS | analysis_type=200 EMA Analysis | conclusion=BEARISH ❌
+2025-10-25 08:44:24,439 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=Infy.NS | analysis_type=50 EMA Analysis
+2025-10-25 08:44:24,439 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=Infy.NS | analysis_type=50 EMA Analysis | conclusion=BULLISH ✅
+2025-10-25 08:44:24,439 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=Infy.NS | analysis_type=Compare DMA
+2025-10-25 08:44:24,439 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=Infy.NS | analysis_type=Compare DMA | conclusion=NEUTRAL ⚠️
+2025-10-25 08:44:24,440 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=Infy.NS | analysis_type=Volume Increase Analysis
+2025-10-25 08:44:24,440 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=Infy.NS | analysis_type=Volume Increase Analysis | conclusion=NEUTRAL ⚠️
+2025-10-25 08:44:24,440 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=Infy.NS | analysis_type=Option Chain Analysis
+2025-10-25 08:44:24,446 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=Infy.NS | analysis_type=Option Chain Analysis | conclusion=BEARISH ❌
+2025-10-25 08:44:24,447 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=Infy.NS | analysis_type=Sentiment Analysis
+2025-10-25 08:44:28,427 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=Infy.NS | analysis_type=Sentiment Analysis | conclusion=BULLISH ✅
+2025-10-25 08:44:28,434 - main - INFO - [trace_action:59] - [ACTION] Starting analysis for stock | stock=HDFCBANK.NS
+2025-10-25 08:44:28,435 - main - DEBUG - [trace_step:67] - [STEP] Fetching stock data | stock=HDFCBANK.NS
+2025-10-25 08:44:28,448 - main - INFO - [trace_success:96] - [SUCCESS] Data fetched successfully | stock=HDFCBANK.NS | data_points=254
+2025-10-25 08:44:28,449 - main - DEBUG - [trace_step:67] - [STEP] Storing indicators | stock=HDFCBANK.NS
+2025-10-25 08:44:28,450 - main - INFO - [trace_success:96] - [SUCCESS] Indicators stored | stock=HDFCBANK.NS
+2025-10-25 08:44:28,451 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=HDFCBANK.NS | analysis_type=200 EMA Analysis
+2025-10-25 08:44:28,452 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=HDFCBANK.NS | analysis_type=200 EMA Analysis | conclusion=BEARISH ❌
+2025-10-25 08:44:28,454 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=HDFCBANK.NS | analysis_type=50 EMA Analysis
+2025-10-25 08:44:28,454 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=HDFCBANK.NS | analysis_type=50 EMA Analysis | conclusion=BEARISH ❌
+2025-10-25 08:44:28,456 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=HDFCBANK.NS | analysis_type=Compare DMA
+2025-10-25 08:44:28,456 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=HDFCBANK.NS | analysis_type=Compare DMA | conclusion=BULLISH ✅
+2025-10-25 08:44:28,459 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=HDFCBANK.NS | analysis_type=Volume Increase Analysis
+2025-10-25 08:44:28,461 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=HDFCBANK.NS | analysis_type=Volume Increase Analysis | conclusion=NEUTRAL ⚠️
+2025-10-25 08:44:28,466 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=HDFCBANK.NS | analysis_type=Option Chain Analysis
+2025-10-25 08:44:28,479 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=HDFCBANK.NS | analysis_type=Option Chain Analysis | conclusion=BEARISH ❌
+2025-10-25 08:44:28,481 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=HDFCBANK.NS | analysis_type=Sentiment Analysis
+2025-10-25 08:44:32,059 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=HDFCBANK.NS | analysis_type=Sentiment Analysis | conclusion=BULLISH ✅
+2025-10-25 08:44:32,067 - main - INFO - [trace_action:59] - [ACTION] Starting analysis for stock | stock=BAJFINANCE.NS
+2025-10-25 08:44:32,067 - main - DEBUG - [trace_step:67] - [STEP] Fetching stock data | stock=BAJFINANCE.NS
+2025-10-25 08:44:32,074 - main - INFO - [trace_success:96] - [SUCCESS] Data fetched successfully | stock=BAJFINANCE.NS | data_points=255
+2025-10-25 08:44:32,074 - main - DEBUG - [trace_step:67] - [STEP] Storing indicators | stock=BAJFINANCE.NS
+2025-10-25 08:44:32,074 - main - INFO - [trace_success:96] - [SUCCESS] Indicators stored | stock=BAJFINANCE.NS
+2025-10-25 08:44:32,075 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=BAJFINANCE.NS | analysis_type=200 EMA Analysis
+2025-10-25 08:44:32,075 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=BAJFINANCE.NS | analysis_type=200 EMA Analysis | conclusion=BEARISH ❌
+2025-10-25 08:44:32,075 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=BAJFINANCE.NS | analysis_type=50 EMA Analysis
+2025-10-25 08:44:32,075 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=BAJFINANCE.NS | analysis_type=50 EMA Analysis | conclusion=BEARISH ❌
+2025-10-25 08:44:32,076 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=BAJFINANCE.NS | analysis_type=Compare DMA
+2025-10-25 08:44:32,076 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=BAJFINANCE.NS | analysis_type=Compare DMA | conclusion=BULLISH ✅
+2025-10-25 08:44:32,076 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=BAJFINANCE.NS | analysis_type=Volume Increase Analysis
+2025-10-25 08:44:32,076 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=BAJFINANCE.NS | analysis_type=Volume Increase Analysis | conclusion=NEUTRAL ⚠️
+2025-10-25 08:44:32,077 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=BAJFINANCE.NS | analysis_type=Option Chain Analysis
+2025-10-25 08:44:32,082 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=BAJFINANCE.NS | analysis_type=Option Chain Analysis | conclusion=BEARISH ❌
+2025-10-25 08:44:32,083 - main - INFO - [trace_action:59] - [ACTION] Performing analysis | stock=BAJFINANCE.NS | analysis_type=Sentiment Analysis
+2025-10-25 08:44:36,292 - main - INFO - [trace_success:96] - [SUCCESS] Analysis completed | stock=BAJFINANCE.NS | analysis_type=Sentiment Analysis | conclusion=BULLISH ✅

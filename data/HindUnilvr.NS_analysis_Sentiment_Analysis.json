@@ -1,0 +1,91 @@
+{
+  "stock": "HindUnilvr.NS",
+  "analysis_type": "Sentiment Analysis",
+  "conclusion": "BULLISH \u2705",
+  "confidence": "High",
+  "reasoning": "Sentiment Analysis for HindUnilvr.NS:\n\nOverall Sentiment Score: 0.168\nSources Analyzed: 4\n\nSources and URLs:\n1. Financial News\n   URL: https://news.google.com/search?q=Hindustan+Unilever+stock+analysis&hl=en&gl=IN&ceid=IN:en\n   Sentiment: BULLISH (Score: 0.000)\n   Confidence: Medium\n   Method: Keyword analysis from Google News\n\n2. Social Media Sentiment\n   URL: https://twitter.com/search?q=Hindustan%20Unilever%20stock\n   Sentiment: BULLISH (Score: 0.000)\n   Confidence: Low\n   Method: Twitter sentiment analysis (mock)\n\n3. Analyst Reports\n   URL: https://www.moneycontrol.com/india/stockpricequote/hindustanunilever\n   Sentiment: NEUTRAL (Score: 0.000)\n   Confidence: High\n   Method: Analyst recommendation analysis\n\n4. Investment Forums\n   URL: https://www.reddit.com/r/IndianStreetBets/search/?q=Hindustan%20Unilever\n   Sentiment: NEUTRAL (Score: 0.000)\n   Confidence: Low\n   Method: Forum discussion analysis\n\nAnalysis: Based on 4 sources, the overall sentiment is BULLISH with positive market sentiment.",
+  "data_points": {
+    "average_sentiment": 0.16761404133998578,
+    "sources_count": 4,
+    "sources": [
+      {
+        "source_name": "Financial News",
+        "url": "https://news.google.com/search?q=Hindustan+Unilever+stock+analysis&hl=en&gl=IN&ceid=IN:en",
+        "sentiment": "BULLISH",
+        "confidence": "Medium",
+        "timestamp": "2025-10-25T08:36:30.218031",
+        "method": "Keyword analysis from Google News"
+      },
+      {
+        "source_name": "Social Media Sentiment",
+        "url": "https://twitter.com/search?q=Hindustan%20Unilever%20stock",
+        "sentiment": "BULLISH",
+        "confidence": "Low",
+        "timestamp": "2025-10-25T08:36:30.219152",
+        "method": "Twitter sentiment analysis (mock)"
+      },
+      {
+        "source_name": "Analyst Reports",
+        "url": "https://www.moneycontrol.com/india/stockpricequote/hindustanunilever",
+        "sentiment": "NEUTRAL",
+        "confidence": "High",
+        "timestamp": "2025-10-25T08:36:30.219160",
+        "method": "Analyst recommendation analysis"
+      },
+      {
+        "source_name": "Investment Forums",
+        "url": "https://www.reddit.com/r/IndianStreetBets/search/?q=Hindustan%20Unilever",
+        "sentiment": "NEUTRAL",
+        "confidence": "Low",
+        "timestamp": "2025-10-25T08:36:30.219163",
+        "method": "Forum discussion analysis"
+      }
+    ],
+    "raw_data": {
+      "symbol": "HindUnilvr.NS",
+      "sources": [
+        {
+          "name": "Financial News",
+          "url": "https://news.google.com/search?q=Hindustan+Unilever+stock+analysis&hl=en&gl=IN&ceid=IN:en",
+          "sentiment": "BULLISH",
+          "sentiment_score": 0.520456165359943,
+          "confidence": "Medium",
+          "timestamp": "2025-10-25T08:36:30.218031",
+          "method": "Keyword analysis from Google News"
+        },
+        {
+          "name": "Social Media Sentiment",
+          "url": "https://twitter.com/search?q=Hindustan%20Unilever%20stock",
+          "sentiment": "BULLISH",
+          "sentiment_score": 0.2,
+          "confidence": "Low",
+          "timestamp": "2025-10-25T08:36:30.219152",
+          "method": "Twitter sentiment analysis (mock)",
+          "note": "This is a demonstration. Real implementation would use Twitter API."
+        },
+        {
+          "name": "Analyst Reports",
+          "url": "https://www.moneycontrol.com/india/stockpricequote/hindustanunilever",
+          "sentiment": "NEUTRAL",
+          "sentiment_score": -0.1,
+          "confidence": "High",
+          "timestamp": "2025-10-25T08:36:30.219160",
+          "method": "Analyst recommendation analysis",
+          "note": "Based on recent analyst reports and recommendations"
+        },
+        {
+          "name": "Investment Forums",
+          "url": "https://www.reddit.com/r/IndianStreetBets/search/?q=Hindustan%20Unilever",
+          "sentiment": "NEUTRAL",
+          "sentiment_score": 0.05,
+          "confidence": "Low",
+          "timestamp": "2025-10-25T08:36:30.219163",
+          "method": "Forum discussion analysis",
+          "note": "Based on recent discussions in investment forums"
+        }
+      ],
+      "timestamp": "2025-10-25T08:36:30.219164"
+    }
+  },
+  "timestamp": "2025-10-25 08:36:30.219200"
+}

@@ -1,0 +1,13 @@
+{
+  "stock": "Reliance.NS",
+  "analysis_type": "200 EMA Analysis",
+  "conclusion": "BEARISH \u274c",
+  "confidence": "Medium",
+  "reasoning": "The stock is trading 2.11% below its 200-day EMA, indicating moderate bearish pressure.",
+  "data_points": {
+    "current_price": 1451.6,
+    "ema_200": 1482.8250722145333,
+    "difference_percent": -2.1057825902484995
+  },
+  "timestamp": "2025-10-25 08:44:20.100197"
+}

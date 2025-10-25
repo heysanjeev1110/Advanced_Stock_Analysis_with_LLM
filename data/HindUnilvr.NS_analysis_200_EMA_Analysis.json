@@ -1,0 +1,13 @@
+{
+  "stock": "HindUnilvr.NS",
+  "analysis_type": "200 EMA Analysis",
+  "conclusion": "BULLISH \u2705",
+  "confidence": "Medium",
+  "reasoning": "The stock is trading 2.10% above its 200-day EMA, indicating moderate bullish momentum.",
+  "data_points": {
+    "current_price": 2516.4,
+    "ema_200": 2464.639284220305,
+    "difference_percent": 2.100133521002031
+  },
+  "timestamp": "2025-10-25 08:36:26.346089"
+}

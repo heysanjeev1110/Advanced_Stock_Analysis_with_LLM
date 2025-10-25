@@ -1,0 +1,15 @@
+{
+  "stock": "BAJFINANCE.NS",
+  "analysis_type": "Compare DMA",
+  "conclusion": "BULLISH \u2705",
+  "confidence": "Medium",
+  "reasoning": "DMA values show ascending order (10 DMA > 20 DMA > 30 DMA), indicating upward momentum. Gap between 10-20 DMA: 2.85%, Gap between 20-30 DMA: 0.94%",
+  "data_points": {
+    "dma_10": 1062.69,
+    "dma_20": 1033.2375,
+    "dma_30": 1023.6516666666666,
+    "gap_10_20_percent": 2.8505062969549693,
+    "gap_20_30_percent": 0.9364350828976633
+  },
+  "timestamp": "2025-10-25 08:44:32.076202"
+}

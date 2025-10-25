@@ -1,0 +1,14 @@
+{
+  "stock": "HDFCBANK.NS",
+  "analysis_type": "Trend Analysis (ADX)",
+  "conclusion": "BEARISH \u274c",
+  "confidence": "Medium",
+  "reasoning": "ADX of 39.69 indicates a strong trend. Price is trending downward.",
+  "data_points": {
+    "adx": 39.68595323721417,
+    "current_price": 994.75,
+    "ema_50": 1156.040529903518,
+    "trend_strength": "Strong"
+  },
+  "timestamp": "2025-10-25 08:32:49.353926"
+}

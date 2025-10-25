@@ -1,0 +1,60 @@
+# Stock Technical Analysis Configuration
+
+# Default stocks to analyze
+default_stocks:
+  - symbol: Reliance.NS
+    name: Reliance Industries
+  - symbol: Infy.NS
+    name: Infosys
+  - symbol: HindUnilvr.NS
+    name: Hindustan Unilever
+  - symbol: HDFCBANK.NS
+    name: HDFC Bank
+  - symbol: BAJFINANCE.NS
+    name: Bajaj Finance
+
+# Email configuration
+email:
+  recipient: heysanjeev1110@gmail.com
+  subject: Summary of Issue Analysis done now
+  gmail_creds_file: credentials.json  # OAuth credentials
+  gmail_token_path: token.json        # Token storage
+
+# Analysis parameters
+analysis:
+  lookback_days: 200
+  volume_increase_threshold: 5  # Percentage
+  adx_strong_trend: 40
+  adx_moderate_trend: 25
+  ema_periods:
+    - 200
+    - 50
+  dma_periods:
+    - 10
+    - 20
+    - 30
+
+# Logging configuration
+logging:
+  level: DEBUG
+  format: "%(asctime)s - %(name)s - %(levelname)s - [%(funcName)s:%(lineno)d] - %(message)s"
+  file: logs/stock_analysis.log
+  max_file_size: 10485760  # 10MB
+  backup_count: 5
+  console_level: INFO
+  file_level: DEBUG
+  trace_enabled: true
+  performance_logging: true
+
+# MCP server configuration
+mcp:
+  host: localhost
+  port: 8000
+  endpoint: /mcp/stock-analysis
+
+# Yahoo Finance configuration
+yahoo_finance:
+  request_delay: 2  # Seconds between requests to avoid rate limiting
+  max_retries: 3    # Number of retry attempts on failure
+  timeout: 30       # Request timeout in seconds
+

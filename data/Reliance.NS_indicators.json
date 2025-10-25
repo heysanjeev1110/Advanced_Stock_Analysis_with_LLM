@@ -1,0 +1,19 @@
+{
+  "symbol": "Reliance.NS",
+  "timestamp": "2025-10-25 08:44:20.096238",
+  "current_price": 1451.6,
+  "ema_200": 1482.8250722145333,
+  "ema_50": 1399.9017867702576,
+  "dma_10": 1415.4,
+  "dma_20": 1393.895,
+  "dma_30": 1395.3466666666668,
+  "obv_last_5_days": [
+    52477926,
+    77199904,
+    75133735,
+    56426645,
+    66127482
+  ],
+  "adx": 34.50166735277154,
+  "calculation_notes": "EMA calculated using standard formula: EMA = (Close - Previous EMA) \u00d7 (2/(n+1)) + Previous EMA"
+}

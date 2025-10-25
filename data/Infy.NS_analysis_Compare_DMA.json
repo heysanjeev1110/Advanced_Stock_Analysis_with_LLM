@@ -1,0 +1,15 @@
+{
+  "stock": "Infy.NS",
+  "analysis_type": "Compare DMA",
+  "conclusion": "NEUTRAL \u26a0\ufe0f",
+  "confidence": "Low",
+  "reasoning": "DMA values show mixed signals. 10 DMA above 20 DMA, 20 DMA below 30 DMA.",
+  "data_points": {
+    "dma_10": 1485.35,
+    "dma_20": 1478.8200000000002,
+    "dma_30": 1487.3733333333332,
+    "gap_10_20_percent": 0.44156827741035043,
+    "gap_20_30_percent": -0.5750629745501953
+  },
+  "timestamp": "2025-10-25 08:44:24.439785"
+}

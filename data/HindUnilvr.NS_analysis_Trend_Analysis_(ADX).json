@@ -1,0 +1,14 @@
+{
+  "stock": "HindUnilvr.NS",
+  "analysis_type": "Trend Analysis (ADX)",
+  "conclusion": "BEARISH \u274c",
+  "confidence": "High",
+  "reasoning": "ADX of 41.16 indicates a very strong trend. Price is trending downward.",
+  "data_points": {
+    "adx": 41.16445988715798,
+    "current_price": 2516.4,
+    "ema_50": 2545.1416891584163,
+    "trend_strength": "Very strong"
+  },
+  "timestamp": "2025-10-25 08:36:26.355583"
+}

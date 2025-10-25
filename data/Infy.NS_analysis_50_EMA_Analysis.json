@@ -1,0 +1,13 @@
+{
+  "stock": "Infy.NS",
+  "analysis_type": "50 EMA Analysis",
+  "conclusion": "BULLISH \u2705",
+  "confidence": "Medium",
+  "reasoning": "The stock is trading 2.15% above its 50-day EMA, indicating moderate bullish momentum.",
+  "data_points": {
+    "current_price": 1525.4,
+    "ema_50": 1493.2666690781039,
+    "difference_percent": 2.1518816154742373
+  },
+  "timestamp": "2025-10-25 08:44:24.439199"
+}

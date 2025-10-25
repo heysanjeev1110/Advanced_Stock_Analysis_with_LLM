@@ -1,0 +1,13 @@
+{
+  "stock": "Reliance.NS",
+  "analysis_type": "50 EMA Analysis",
+  "conclusion": "BULLISH \u2705",
+  "confidence": "Medium",
+  "reasoning": "The stock is trading 3.69% above its 50-day EMA, indicating moderate bullish momentum.",
+  "data_points": {
+    "current_price": 1451.6,
+    "ema_50": 1399.9017867702576,
+    "difference_percent": 3.6929885880791944
+  },
+  "timestamp": "2025-10-25 08:44:20.103001"
+}

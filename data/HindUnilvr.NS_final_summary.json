@@ -1,0 +1,200 @@
+{
+  "stock": "HindUnilvr.NS",
+  "date": "2025-10-25",
+  "results": [
+    {
+      "stock": "HindUnilvr.NS",
+      "analysis_type": "200 EMA Analysis",
+      "conclusion": "BULLISH \u2705",
+      "confidence": "Medium",
+      "reasoning": "The stock is trading 2.10% above its 200-day EMA, indicating moderate bullish momentum.",
+      "data_points": {
+        "current_price": 2516.4,
+        "ema_200": 2464.639284220305,
+        "difference_percent": 2.100133521002031
+      },
+      "timestamp": "2025-10-25 08:36:26.346089"
+    },
+    {
+      "stock": "HindUnilvr.NS",
+      "analysis_type": "50 EMA Analysis",
+      "conclusion": "BEARISH \u274c",
+      "confidence": "Medium",
+      "reasoning": "The stock is trading 1.13% below its 50-day EMA, indicating moderate bearish pressure.",
+      "data_points": {
+        "current_price": 2516.4,
+        "ema_50": 2545.1416891584163,
+        "difference_percent": -1.1292765853016222
+      },
+      "timestamp": "2025-10-25 08:36:26.347156"
+    },
+    {
+      "stock": "HindUnilvr.NS",
+      "analysis_type": "Compare DMA",
+      "conclusion": "NEUTRAL \u26a0\ufe0f",
+      "confidence": "Low",
+      "reasoning": "DMA values show mixed signals. 10 DMA above 20 DMA, 20 DMA below 30 DMA.",
+      "data_points": {
+        "dma_10": 2551.23,
+        "dma_20": 2536.625,
+        "dma_30": 2548.5633333333335,
+        "gap_10_20_percent": 0.5757650421327558,
+        "gap_20_30_percent": -0.4684338496590956
+      },
+      "timestamp": "2025-10-25 08:36:26.347792"
+    },
+    {
+      "stock": "HindUnilvr.NS",
+      "analysis_type": "Option Chain Analysis",
+      "conclusion": "BEARISH \u274c",
+      "confidence": "High",
+      "reasoning": "Option Chain Analysis at current price \u20b92516.4:\n\nCALLS Analysis (3 strikes at/above current price):\n- Open Interest Sum: 1,329\n- LTP Sum: \u20b9117.40\n- Volume Sum: 4,889\n- ASK Sum: \u20b9114.60\n\nPUTS Analysis (3 strikes at/below current price):\n- Open Interest Sum: 0\n- LTP Sum: \u20b90.00\n- Volume Sum: 1,249\n- ASK Sum: \u20b90.00\n\nSignal Analysis:\n- OI Signal: BEARISH (Calls OI: 1,329 vs Puts OI: 0)\n- LTP Signal: BEARISH (Calls LTP: \u20b9117.40 vs Puts LTP: \u20b90.00)\n- Volume Signal: BEARISH (Calls Volume: 4,889 vs Puts Volume: 1,249)\n- ASK Signal: BEARISH (Calls ASK: \u20b9114.60 vs Puts ASK: \u20b90.00)\n",
+      "data_points": {
+        "current_price": 2516.4,
+        "calls_analysis": {
+          "oi_sum": "1329",
+          "ltp_sum": 117.4,
+          "volume_sum": "4889",
+          "ask_sum": 114.6,
+          "count": 3
+        },
+        "puts_analysis": {
+          "oi_sum": 0,
+          "ltp_sum": 0,
+          "volume_sum": "1249",
+          "ask_sum": 0,
+          "count": 3
+        },
+        "signals": {
+          "oi": "BEARISH",
+          "ltp": "BEARISH",
+          "volume": "BEARISH",
+          "ask": "BEARISH"
+        },
+        "calls_strikes": [
+          2520,
+          2540,
+          2560
+        ],
+        "puts_strikes": [
+          2500,
+          2480,
+          2460
+        ]
+      },
+      "timestamp": "2025-10-25 08:36:26.354198"
+    },
+    {
+      "stock": "HindUnilvr.NS",
+      "analysis_type": "Trend Analysis (ADX)",
+      "conclusion": "BEARISH \u274c",
+      "confidence": "High",
+      "reasoning": "ADX of 41.16 indicates a very strong trend. Price is trending downward.",
+      "data_points": {
+        "adx": 41.16445988715798,
+        "current_price": 2516.4,
+        "ema_50": 2545.1416891584163,
+        "trend_strength": "Very strong"
+      },
+      "timestamp": "2025-10-25 08:36:26.355583"
+    },
+    {
+      "stock": "HindUnilvr.NS",
+      "analysis_type": "Sentiment Analysis",
+      "conclusion": "BULLISH \u2705",
+      "confidence": "High",
+      "reasoning": "Sentiment Analysis for HindUnilvr.NS:\n\nOverall Sentiment Score: 0.168\nSources Analyzed: 4\n\nSources and URLs:\n1. Financial News\n   URL: https://news.google.com/search?q=Hindustan+Unilever+stock+analysis&hl=en&gl=IN&ceid=IN:en\n   Sentiment: BULLISH (Score: 0.000)\n   Confidence: Medium\n   Method: Keyword analysis from Google News\n\n2. Social Media Sentiment\n   URL: https://twitter.com/search?q=Hindustan%20Unilever%20stock\n   Sentiment: BULLISH (Score: 0.000)\n   Confidence: Low\n   Method: Twitter sentiment analysis (mock)\n\n3. Analyst Reports\n   URL: https://www.moneycontrol.com/india/stockpricequote/hindustanunilever\n   Sentiment: NEUTRAL (Score: 0.000)\n   Confidence: High\n   Method: Analyst recommendation analysis\n\n4. Investment Forums\n   URL: https://www.reddit.com/r/IndianStreetBets/search/?q=Hindustan%20Unilever\n   Sentiment: NEUTRAL (Score: 0.000)\n   Confidence: Low\n   Method: Forum discussion analysis\n\nAnalysis: Based on 4 sources, the overall sentiment is BULLISH with positive market sentiment.",
+      "data_points": {
+        "average_sentiment": 0.16761404133998578,
+        "sources_count": 4,
+        "sources": [
+          {
+            "source_name": "Financial News",
+            "url": "https://news.google.com/search?q=Hindustan+Unilever+stock+analysis&hl=en&gl=IN&ceid=IN:en",
+            "sentiment": "BULLISH",
+            "confidence": "Medium",
+            "timestamp": "2025-10-25T08:36:30.218031",
+            "method": "Keyword analysis from Google News"
+          },
+          {
+            "source_name": "Social Media Sentiment",
+            "url": "https://twitter.com/search?q=Hindustan%20Unilever%20stock",
+            "sentiment": "BULLISH",
+            "confidence": "Low",
+            "timestamp": "2025-10-25T08:36:30.219152",
+            "method": "Twitter sentiment analysis (mock)"
+          },
+          {
+            "source_name": "Analyst Reports",
+            "url": "https://www.moneycontrol.com/india/stockpricequote/hindustanunilever",
+            "sentiment": "NEUTRAL",
+            "confidence": "High",
+            "timestamp": "2025-10-25T08:36:30.219160",
+            "method": "Analyst recommendation analysis"
+          },
+          {
+            "source_name": "Investment Forums",
+            "url": "https://www.reddit.com/r/IndianStreetBets/search/?q=Hindustan%20Unilever",
+            "sentiment": "NEUTRAL",
+            "confidence": "Low",
+            "timestamp": "2025-10-25T08:36:30.219163",
+            "method": "Forum discussion analysis"
+          }
+        ],
+        "raw_data": {
+          "symbol": "HindUnilvr.NS",
+          "sources": [
+            {
+              "name": "Financial News",
+              "url": "https://news.google.com/search?q=Hindustan+Unilever+stock+analysis&hl=en&gl=IN&ceid=IN:en",
+              "sentiment": "BULLISH",
+              "sentiment_score": 0.520456165359943,
+              "confidence": "Medium",
+              "timestamp": "2025-10-25T08:36:30.218031",
+              "method": "Keyword analysis from Google News"
+            },
+            {
+              "name": "Social Media Sentiment",
+              "url": "https://twitter.com/search?q=Hindustan%20Unilever%20stock",
+              "sentiment": "BULLISH",
+              "sentiment_score": 0.2,
+              "confidence": "Low",
+              "timestamp": "2025-10-25T08:36:30.219152",
+              "method": "Twitter sentiment analysis (mock)",
+              "note": "This is a demonstration. Real implementation would use Twitter API."
+            },
+            {
+              "name": "Analyst Reports",
+              "url": "https://www.moneycontrol.com/india/stockpricequote/hindustanunilever",
+              "sentiment": "NEUTRAL",
+              "sentiment_score": -0.1,
+              "confidence": "High",
+              "timestamp": "2025-10-25T08:36:30.219160",
+              "method": "Analyst recommendation analysis",
+              "note": "Based on recent analyst reports and recommendations"
+            },
+            {
+              "name": "Investment Forums",
+              "url": "https://www.reddit.com/r/IndianStreetBets/search/?q=Hindustan%20Unilever",
+              "sentiment": "NEUTRAL",
+              "sentiment_score": 0.05,
+              "confidence": "Low",
+              "timestamp": "2025-10-25T08:36:30.219163",
+              "method": "Forum discussion analysis",
+              "note": "Based on recent discussions in investment forums"
+            }
+          ],
+          "timestamp": "2025-10-25T08:36:30.219164"
+        }
+      },
+      "timestamp": "2025-10-25 08:36:30.219200"
+    }
+  ],
+  "overall_signal": "BEARISH",
+  "reasoning": "The stock shows 2 positive signals, 3 negative signals, and 1 neutral signals.",
+  "recommendation": "Consider defensive positioning or waiting for better entry points.",
+  "risk_factors": "3 bearish signal(s) present",
+  "bullish_count": 2,
+  "bearish_count": 3,
+  "neutral_count": 1
+}

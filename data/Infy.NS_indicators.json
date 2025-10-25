@@ -1,0 +1,19 @@
+{
+  "symbol": "Infy.NS",
+  "timestamp": "2025-10-25 08:44:24.437217",
+  "current_price": 1525.4,
+  "ema_200": 1585.4305520709588,
+  "ema_50": 1493.2666690781039,
+  "dma_10": 1485.35,
+  "dma_20": 1478.8200000000002,
+  "dma_30": 1487.3733333333332,
+  "obv_last_5_days": [
+    -60333356,
+    -58634652,
+    -38276028,
+    -38276028,
+    -46928285
+  ],
+  "adx": 15.80172976258284,
+  "calculation_notes": "EMA calculated using standard formula: EMA = (Close - Previous EMA) \u00d7 (2/(n+1)) + Previous EMA"
+}

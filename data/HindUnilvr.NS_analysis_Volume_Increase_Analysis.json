@@ -1,0 +1,30 @@
+{
+  "stock": "HindUnilvr.NS",
+  "analysis_type": "Volume Increase Analysis",
+  "conclusion": "NEUTRAL \u26a0\ufe0f",
+  "confidence": "Low",
+  "reasoning": "Volume increases were inconsistent - 1 out of 4 days met the 5% threshold.",
+  "data_points": {
+    "obv_values": [
+      14172984,
+      13161499,
+      13079479,
+      16466223,
+      13355423
+    ],
+    "percentage_changes": [
+      -7.136711648019924,
+      -0.6231812956867603,
+      25.893569613896698,
+      -18.892006989095194
+    ],
+    "meets_threshold": [
+      false,
+      false,
+      true,
+      false
+    ],
+    "threshold": 5
+  },
+  "timestamp": "2025-10-25 08:32:45.452167"
+}

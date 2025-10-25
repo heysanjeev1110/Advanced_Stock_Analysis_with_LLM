@@ -1,0 +1,15 @@
+{
+  "stock": "Reliance.NS",
+  "analysis_type": "Compare DMA",
+  "conclusion": "NEUTRAL \u26a0\ufe0f",
+  "confidence": "Low",
+  "reasoning": "DMA values show mixed signals. 10 DMA above 20 DMA, 20 DMA below 30 DMA.",
+  "data_points": {
+    "dma_10": 1415.4,
+    "dma_20": 1393.895,
+    "dma_30": 1395.3466666666668,
+    "gap_10_20_percent": 1.54279913479854,
+    "gap_20_30_percent": -0.10403627294532476
+  },
+  "timestamp": "2025-10-25 08:44:20.105997"
+}

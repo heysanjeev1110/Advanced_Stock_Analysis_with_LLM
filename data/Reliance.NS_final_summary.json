@@ -1,0 +1,216 @@
+{
+  "stock": "Reliance.NS",
+  "date": "2025-10-25",
+  "results": [
+    {
+      "stock": "Reliance.NS",
+      "analysis_type": "200 EMA Analysis",
+      "conclusion": "BEARISH \u274c",
+      "confidence": "Medium",
+      "reasoning": "The stock is trading 2.11% below its 200-day EMA, indicating moderate bearish pressure.",
+      "data_points": {
+        "current_price": 1451.6,
+        "ema_200": 1482.8250722145333,
+        "difference_percent": -2.1057825902484995
+      },
+      "timestamp": "2025-10-25 08:44:20.100197"
+    },
+    {
+      "stock": "Reliance.NS",
+      "analysis_type": "50 EMA Analysis",
+      "conclusion": "BULLISH \u2705",
+      "confidence": "Medium",
+      "reasoning": "The stock is trading 3.69% above its 50-day EMA, indicating moderate bullish momentum.",
+      "data_points": {
+        "current_price": 1451.6,
+        "ema_50": 1399.9017867702576,
+        "difference_percent": 3.6929885880791944
+      },
+      "timestamp": "2025-10-25 08:44:20.103001"
+    },
+    {
+      "stock": "Reliance.NS",
+      "analysis_type": "Compare DMA",
+      "conclusion": "NEUTRAL \u26a0\ufe0f",
+      "confidence": "Low",
+      "reasoning": "DMA values show mixed signals. 10 DMA above 20 DMA, 20 DMA below 30 DMA.",
+      "data_points": {
+        "dma_10": 1415.4,
+        "dma_20": 1393.895,
+        "dma_30": 1395.3466666666668,
+        "gap_10_20_percent": 1.54279913479854,
+        "gap_20_30_percent": -0.10403627294532476
+      },
+      "timestamp": "2025-10-25 08:44:20.105997"
+    },
+    {
+      "stock": "Reliance.NS",
+      "analysis_type": "Volume Increase Analysis",
+      "conclusion": "NEUTRAL \u26a0\ufe0f",
+      "confidence": "Low",
+      "reasoning": "Volume increases were inconsistent - 2 out of 4 days met the 5% threshold.",
+      "data_points": {
+        "obv_values": [
+          52477926,
+          77199904,
+          75133735,
+          56426645,
+          66127482
+        ],
+        "percentage_changes": [
+          47.10928934196066,
+          -2.6763880431768414,
+          -24.89838951837014,
+          17.191943628759073
+        ],
+        "meets_threshold": [
+          true,
+          false,
+          false,
+          true
+        ],
+        "threshold": 5
+      },
+      "timestamp": "2025-10-25 08:44:20.113440"
+    },
+    {
+      "stock": "Reliance.NS",
+      "analysis_type": "Option Chain Analysis",
+      "conclusion": "BEARISH \u274c",
+      "confidence": "High",
+      "reasoning": "Option Chain Analysis at current price \u20b91451.6:\n\nCALLS Analysis (3 strikes at/above current price):\n- Open Interest Sum: 7,798\n- LTP Sum: \u20b975.50\n- Volume Sum: 7,735\n- ASK Sum: \u20b958.54\n\nPUTS Analysis (3 strikes at/below current price):\n- Open Interest Sum: 0\n- LTP Sum: \u20b90.00\n- Volume Sum: 0\n- ASK Sum: \u20b90.00\n\nSignal Analysis:\n- OI Signal: BEARISH (Calls OI: 7,798 vs Puts OI: 0)\n- LTP Signal: BEARISH (Calls LTP: \u20b975.50 vs Puts LTP: \u20b90.00)\n- Volume Signal: BEARISH (Calls Volume: 7,735 vs Puts Volume: 0)\n- ASK Signal: BEARISH (Calls ASK: \u20b958.54 vs Puts ASK: \u20b90.00)\n",
+      "data_points": {
+        "current_price": 1451.6,
+        "calls_analysis": {
+          "oi_sum": "7798",
+          "ltp_sum": 75.5,
+          "volume_sum": "7735",
+          "ask_sum": 58.54,
+          "count": 3
+        },
+        "puts_analysis": {
+          "oi_sum": 0,
+          "ltp_sum": 0,
+          "volume_sum": 0,
+          "ask_sum": 0,
+          "count": 3
+        },
+        "signals": {
+          "oi": "BEARISH",
+          "ltp": "BEARISH",
+          "volume": "BEARISH",
+          "ask": "BEARISH"
+        },
+        "calls_strikes": [
+          1460,
+          1470,
+          1480
+        ],
+        "puts_strikes": [
+          1450,
+          1440,
+          1430
+        ]
+      },
+      "timestamp": "2025-10-25 08:44:20.141368"
+    },
+    {
+      "stock": "Reliance.NS",
+      "analysis_type": "Sentiment Analysis",
+      "conclusion": "BULLISH \u2705",
+      "confidence": "High",
+      "reasoning": "Sentiment Analysis for Reliance.NS:\n\nOverall Sentiment Score: 0.192\nSources Analyzed: 4\n\nSources and URLs:\n1. Financial News\n   URL: https://news.google.com/search?q=Reliance+Industries+stock+analysis&hl=en&gl=IN&ceid=IN:en\n   Sentiment: BULLISH (Score: 0.000)\n   Confidence: Medium\n   Method: Keyword analysis from Google News\n\n2. Social Media Sentiment\n   URL: https://twitter.com/search?q=Reliance%20Industries%20stock\n   Sentiment: BULLISH (Score: 0.000)\n   Confidence: Low\n   Method: Twitter sentiment analysis (mock)\n\n3. Analyst Reports\n   URL: https://www.moneycontrol.com/india/stockpricequote/relianceindustries\n   Sentiment: NEUTRAL (Score: 0.000)\n   Confidence: High\n   Method: Analyst recommendation analysis\n\n4. Investment Forums\n   URL: https://www.reddit.com/r/IndianStreetBets/search/?q=Reliance%20Industries\n   Sentiment: NEUTRAL (Score: 0.000)\n   Confidence: Low\n   Method: Forum discussion analysis\n\nAnalysis: Based on 4 sources, the overall sentiment is BULLISH with positive market sentiment.",
+      "data_points": {
+        "average_sentiment": 0.19222135021769507,
+        "sources_count": 4,
+        "sources": [
+          {
+            "source_name": "Financial News",
+            "url": "https://news.google.com/search?q=Reliance+Industries+stock+analysis&hl=en&gl=IN&ceid=IN:en",
+            "sentiment": "BULLISH",
+            "confidence": "Medium",
+            "timestamp": "2025-10-25T08:44:24.420095",
+            "method": "Keyword analysis from Google News"
+          },
+          {
+            "source_name": "Social Media Sentiment",
+            "url": "https://twitter.com/search?q=Reliance%20Industries%20stock",
+            "sentiment": "BULLISH",
+            "confidence": "Low",
+            "timestamp": "2025-10-25T08:44:24.421228",
+            "method": "Twitter sentiment analysis (mock)"
+          },
+          {
+            "source_name": "Analyst Reports",
+            "url": "https://www.moneycontrol.com/india/stockpricequote/relianceindustries",
+            "sentiment": "NEUTRAL",
+            "confidence": "High",
+            "timestamp": "2025-10-25T08:44:24.421235",
+            "method": "Analyst recommendation analysis"
+          },
+          {
+            "source_name": "Investment Forums",
+            "url": "https://www.reddit.com/r/IndianStreetBets/search/?q=Reliance%20Industries",
+            "sentiment": "NEUTRAL",
+            "confidence": "Low",
+            "timestamp": "2025-10-25T08:44:24.421240",
+            "method": "Forum discussion analysis"
+          }
+        ],
+        "raw_data": {
+          "symbol": "Reliance.NS",
+          "sources": [
+            {
+              "name": "Financial News",
+              "url": "https://news.google.com/search?q=Reliance+Industries+stock+analysis&hl=en&gl=IN&ceid=IN:en",
+              "sentiment": "BULLISH",
+              "sentiment_score": 0.6188854008707803,
+              "confidence": "Medium",
+              "timestamp": "2025-10-25T08:44:24.420095",
+              "method": "Keyword analysis from Google News"
+            },
+            {
+              "name": "Social Media Sentiment",
+              "url": "https://twitter.com/search?q=Reliance%20Industries%20stock",
+              "sentiment": "BULLISH",
+              "sentiment_score": 0.2,
+              "confidence": "Low",
+              "timestamp": "2025-10-25T08:44:24.421228",
+              "method": "Twitter sentiment analysis (mock)",
+              "note": "This is a demonstration. Real implementation would use Twitter API."
+            },
+            {
+              "name": "Analyst Reports",
+              "url": "https://www.moneycontrol.com/india/stockpricequote/relianceindustries",
+              "sentiment": "NEUTRAL",
+              "sentiment_score": -0.1,
+              "confidence": "High",
+              "timestamp": "2025-10-25T08:44:24.421235",
+              "method": "Analyst recommendation analysis",
+              "note": "Based on recent analyst reports and recommendations"
+            },
+            {
+              "name": "Investment Forums",
+              "url": "https://www.reddit.com/r/IndianStreetBets/search/?q=Reliance%20Industries",
+              "sentiment": "NEUTRAL",
+              "sentiment_score": 0.05,
+              "confidence": "Low",
+              "timestamp": "2025-10-25T08:44:24.421240",
+              "method": "Forum discussion analysis",
+              "note": "Based on recent discussions in investment forums"
+            }
+          ],
+          "timestamp": "2025-10-25T08:44:24.421241"
+        }
+      },
+      "timestamp": "2025-10-25 08:44:24.421275"
+    }
+  ],
+  "overall_signal": "NEUTRAL",
+  "reasoning": "The stock shows 2 positive signals, 2 negative signals, and 2 neutral signals.",
+  "recommendation": "Wait for clearer signals before taking a position.",
+  "risk_factors": "2 bearish signal(s) present",
+  "bullish_count": 2,
+  "bearish_count": 2,
+  "neutral_count": 2
+}

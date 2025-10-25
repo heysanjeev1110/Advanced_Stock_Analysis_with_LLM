@@ -1,0 +1,216 @@
+{
+  "stock": "Infy.NS",
+  "date": "2025-10-25",
+  "results": [
+    {
+      "stock": "Infy.NS",
+      "analysis_type": "200 EMA Analysis",
+      "conclusion": "BEARISH \u274c",
+      "confidence": "Medium",
+      "reasoning": "The stock is trading 3.79% below its 200-day EMA, indicating moderate bearish pressure.",
+      "data_points": {
+        "current_price": 1525.4,
+        "ema_200": 1585.4305520709588,
+        "difference_percent": -3.7863879936301332
+      },
+      "timestamp": "2025-10-25 08:44:24.438582"
+    },
+    {
+      "stock": "Infy.NS",
+      "analysis_type": "50 EMA Analysis",
+      "conclusion": "BULLISH \u2705",
+      "confidence": "Medium",
+      "reasoning": "The stock is trading 2.15% above its 50-day EMA, indicating moderate bullish momentum.",
+      "data_points": {
+        "current_price": 1525.4,
+        "ema_50": 1493.2666690781039,
+        "difference_percent": 2.1518816154742373
+      },
+      "timestamp": "2025-10-25 08:44:24.439199"
+    },
+    {
+      "stock": "Infy.NS",
+      "analysis_type": "Compare DMA",
+      "conclusion": "NEUTRAL \u26a0\ufe0f",
+      "confidence": "Low",
+      "reasoning": "DMA values show mixed signals. 10 DMA above 20 DMA, 20 DMA below 30 DMA.",
+      "data_points": {
+        "dma_10": 1485.35,
+        "dma_20": 1478.8200000000002,
+        "dma_30": 1487.3733333333332,
+        "gap_10_20_percent": 0.44156827741035043,
+        "gap_20_30_percent": -0.5750629745501953
+      },
+      "timestamp": "2025-10-25 08:44:24.439785"
+    },
+    {
+      "stock": "Infy.NS",
+      "analysis_type": "Volume Increase Analysis",
+      "conclusion": "NEUTRAL \u26a0\ufe0f",
+      "confidence": "Low",
+      "reasoning": "Volume increases were inconsistent - 1 out of 4 days met the 5% threshold.",
+      "data_points": {
+        "obv_values": [
+          -60333356,
+          -58634652,
+          -38276028,
+          -38276028,
+          -46928285
+        ],
+        "percentage_changes": [
+          -2.8155304339443674,
+          -34.7211474880076,
+          -0.0,
+          22.604897770479216
+        ],
+        "meets_threshold": [
+          false,
+          false,
+          false,
+          true
+        ],
+        "threshold": 5
+      },
+      "timestamp": "2025-10-25 08:44:24.440348"
+    },
+    {
+      "stock": "Infy.NS",
+      "analysis_type": "Option Chain Analysis",
+      "conclusion": "BEARISH \u274c",
+      "confidence": "High",
+      "reasoning": "Option Chain Analysis at current price \u20b91525.4:\n\nCALLS Analysis (3 strikes at/above current price):\n- Open Interest Sum: 7,967\n- LTP Sum: \u20b954.75\n- Volume Sum: 11,976\n- ASK Sum: \u20b90.00\n\nPUTS Analysis (3 strikes at/below current price):\n- Open Interest Sum: 0\n- LTP Sum: \u20b90.00\n- Volume Sum: 0\n- ASK Sum: \u20b90.00\n\nSignal Analysis:\n- OI Signal: BEARISH (Calls OI: 7,967 vs Puts OI: 0)\n- LTP Signal: BEARISH (Calls LTP: \u20b954.75 vs Puts LTP: \u20b90.00)\n- Volume Signal: BEARISH (Calls Volume: 11,976 vs Puts Volume: 0)\n- ASK Signal: NEUTRAL (Calls ASK: \u20b90.00 vs Puts ASK: \u20b90.00)\n",
+      "data_points": {
+        "current_price": 1525.4,
+        "calls_analysis": {
+          "oi_sum": "7967",
+          "ltp_sum": 54.75,
+          "volume_sum": "11976",
+          "ask_sum": 0,
+          "count": 3
+        },
+        "puts_analysis": {
+          "oi_sum": 0,
+          "ltp_sum": 0,
+          "volume_sum": 0,
+          "ask_sum": 0,
+          "count": 3
+        },
+        "signals": {
+          "oi": "BEARISH",
+          "ltp": "BEARISH",
+          "volume": "BEARISH",
+          "ask": "NEUTRAL"
+        },
+        "calls_strikes": [
+          1540,
+          1560,
+          1580
+        ],
+        "puts_strikes": [
+          1520,
+          1500,
+          1480
+        ]
+      },
+      "timestamp": "2025-10-25 08:44:24.446269"
+    },
+    {
+      "stock": "Infy.NS",
+      "analysis_type": "Sentiment Analysis",
+      "conclusion": "BULLISH \u2705",
+      "confidence": "High",
+      "reasoning": "Sentiment Analysis for Infy.NS:\n\nOverall Sentiment Score: 0.172\nSources Analyzed: 4\n\nSources and URLs:\n1. Financial News\n   URL: https://news.google.com/search?q=Infosys+stock+analysis&hl=en&gl=IN&ceid=IN:en\n   Sentiment: BULLISH (Score: 0.000)\n   Confidence: Medium\n   Method: Keyword analysis from Google News\n\n2. Social Media Sentiment\n   URL: https://twitter.com/search?q=Infosys%20stock\n   Sentiment: BULLISH (Score: 0.000)\n   Confidence: Low\n   Method: Twitter sentiment analysis (mock)\n\n3. Analyst Reports\n   URL: https://www.moneycontrol.com/india/stockpricequote/infosys\n   Sentiment: NEUTRAL (Score: 0.000)\n   Confidence: High\n   Method: Analyst recommendation analysis\n\n4. Investment Forums\n   URL: https://www.reddit.com/r/IndianStreetBets/search/?q=Infosys\n   Sentiment: NEUTRAL (Score: 0.000)\n   Confidence: Low\n   Method: Forum discussion analysis\n\nAnalysis: Based on 4 sources, the overall sentiment is BULLISH with positive market sentiment.",
+      "data_points": {
+        "average_sentiment": 0.1715393766678747,
+        "sources_count": 4,
+        "sources": [
+          {
+            "source_name": "Financial News",
+            "url": "https://news.google.com/search?q=Infosys+stock+analysis&hl=en&gl=IN&ceid=IN:en",
+            "sentiment": "BULLISH",
+            "confidence": "Medium",
+            "timestamp": "2025-10-25T08:44:28.426114",
+            "method": "Keyword analysis from Google News"
+          },
+          {
+            "source_name": "Social Media Sentiment",
+            "url": "https://twitter.com/search?q=Infosys%20stock",
+            "sentiment": "BULLISH",
+            "confidence": "Low",
+            "timestamp": "2025-10-25T08:44:28.427253",
+            "method": "Twitter sentiment analysis (mock)"
+          },
+          {
+            "source_name": "Analyst Reports",
+            "url": "https://www.moneycontrol.com/india/stockpricequote/infosys",
+            "sentiment": "NEUTRAL",
+            "confidence": "High",
+            "timestamp": "2025-10-25T08:44:28.427261",
+            "method": "Analyst recommendation analysis"
+          },
+          {
+            "source_name": "Investment Forums",
+            "url": "https://www.reddit.com/r/IndianStreetBets/search/?q=Infosys",
+            "sentiment": "NEUTRAL",
+            "confidence": "Low",
+            "timestamp": "2025-10-25T08:44:28.427262",
+            "method": "Forum discussion analysis"
+          }
+        ],
+        "raw_data": {
+          "symbol": "Infy.NS",
+          "sources": [
+            {
+              "name": "Financial News",
+              "url": "https://news.google.com/search?q=Infosys+stock+analysis&hl=en&gl=IN&ceid=IN:en",
+              "sentiment": "BULLISH",
+              "sentiment_score": 0.5361575066714986,
+              "confidence": "Medium",
+              "timestamp": "2025-10-25T08:44:28.426114",
+              "method": "Keyword analysis from Google News"
+            },
+            {
+              "name": "Social Media Sentiment",
+              "url": "https://twitter.com/search?q=Infosys%20stock",
+              "sentiment": "BULLISH",
+              "sentiment_score": 0.2,
+              "confidence": "Low",
+              "timestamp": "2025-10-25T08:44:28.427253",
+              "method": "Twitter sentiment analysis (mock)",
+              "note": "This is a demonstration. Real implementation would use Twitter API."
+            },
+            {
+              "name": "Analyst Reports",
+              "url": "https://www.moneycontrol.com/india/stockpricequote/infosys",
+              "sentiment": "NEUTRAL",
+              "sentiment_score": -0.1,
+              "confidence": "High",
+              "timestamp": "2025-10-25T08:44:28.427261",
+              "method": "Analyst recommendation analysis",
+              "note": "Based on recent analyst reports and recommendations"
+            },
+            {
+              "name": "Investment Forums",
+              "url": "https://www.reddit.com/r/IndianStreetBets/search/?q=Infosys",
+              "sentiment": "NEUTRAL",
+              "sentiment_score": 0.05,
+              "confidence": "Low",
+              "timestamp": "2025-10-25T08:44:28.427262",
+              "method": "Forum discussion analysis",
+              "note": "Based on recent discussions in investment forums"
+            }
+          ],
+          "timestamp": "2025-10-25T08:44:28.427263"
+        }
+      },
+      "timestamp": "2025-10-25 08:44:28.427292"
+    }
+  ],
+  "overall_signal": "NEUTRAL",
+  "reasoning": "The stock shows 2 positive signals, 2 negative signals, and 2 neutral signals.",
+  "recommendation": "Wait for clearer signals before taking a position.",
+  "risk_factors": "2 bearish signal(s) present",
+  "bullish_count": 2,
+  "bearish_count": 2,
+  "neutral_count": 2
+}

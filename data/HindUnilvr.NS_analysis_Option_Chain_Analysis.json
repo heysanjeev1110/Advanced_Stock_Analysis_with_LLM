@@ -1,0 +1,41 @@
+{
+  "stock": "HindUnilvr.NS",
+  "analysis_type": "Option Chain Analysis",
+  "conclusion": "BEARISH \u274c",
+  "confidence": "High",
+  "reasoning": "Option Chain Analysis at current price \u20b92516.4:\n\nCALLS Analysis (3 strikes at/above current price):\n- Open Interest Sum: 1,329\n- LTP Sum: \u20b9117.40\n- Volume Sum: 4,889\n- ASK Sum: \u20b9114.60\n\nPUTS Analysis (3 strikes at/below current price):\n- Open Interest Sum: 0\n- LTP Sum: \u20b90.00\n- Volume Sum: 1,249\n- ASK Sum: \u20b90.00\n\nSignal Analysis:\n- OI Signal: BEARISH (Calls OI: 1,329 vs Puts OI: 0)\n- LTP Signal: BEARISH (Calls LTP: \u20b9117.40 vs Puts LTP: \u20b90.00)\n- Volume Signal: BEARISH (Calls Volume: 4,889 vs Puts Volume: 1,249)\n- ASK Signal: BEARISH (Calls ASK: \u20b9114.60 vs Puts ASK: \u20b90.00)\n",
+  "data_points": {
+    "current_price": 2516.4,
+    "calls_analysis": {
+      "oi_sum": "1329",
+      "ltp_sum": 117.4,
+      "volume_sum": "4889",
+      "ask_sum": 114.6,
+      "count": 3
+    },
+    "puts_analysis": {
+      "oi_sum": 0,
+      "ltp_sum": 0,
+      "volume_sum": "1249",
+      "ask_sum": 0,
+      "count": 3
+    },
+    "signals": {
+      "oi": "BEARISH",
+      "ltp": "BEARISH",
+      "volume": "BEARISH",
+      "ask": "BEARISH"
+    },
+    "calls_strikes": [
+      2520,
+      2540,
+      2560
+    ],
+    "puts_strikes": [
+      2500,
+      2480,
+      2460
+    ]
+  },
+  "timestamp": "2025-10-25 08:36:26.354198"
+}

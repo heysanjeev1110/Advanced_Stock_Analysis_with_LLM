@@ -1,0 +1,30 @@
+{
+  "stock": "HDFCBANK.NS",
+  "analysis_type": "Volume Increase Analysis",
+  "conclusion": "NEUTRAL \u26a0\ufe0f",
+  "confidence": "Low",
+  "reasoning": "Volume increases were inconsistent - 1 out of 4 days met the 5% threshold.",
+  "data_points": {
+    "obv_values": [
+      459188687,
+      481383889,
+      484855489,
+      528382015,
+      510674247
+    ],
+    "percentage_changes": [
+      4.833568994264007,
+      0.7211707909900574,
+      8.977216302072225,
+      -3.351319215511149
+    ],
+    "meets_threshold": [
+      false,
+      false,
+      true,
+      false
+    ],
+    "threshold": 5
+  },
+  "timestamp": "2025-10-25 08:44:28.461177"
+}

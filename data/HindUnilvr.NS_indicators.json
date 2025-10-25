@@ -1,0 +1,19 @@
+{
+  "symbol": "HindUnilvr.NS",
+  "timestamp": "2025-10-25 08:36:26.341807",
+  "current_price": 2516.4,
+  "ema_200": 2464.639284220305,
+  "ema_50": 2545.1416891584163,
+  "dma_10": 2551.23,
+  "dma_20": 2536.625,
+  "dma_30": 2548.5633333333335,
+  "obv_last_5_days": [
+    14172984,
+    13161499,
+    13079479,
+    16466223,
+    13355423
+  ],
+  "adx": 41.16445988715798,
+  "calculation_notes": "EMA calculated using standard formula: EMA = (Close - Previous EMA) \u00d7 (2/(n+1)) + Previous EMA"
+}

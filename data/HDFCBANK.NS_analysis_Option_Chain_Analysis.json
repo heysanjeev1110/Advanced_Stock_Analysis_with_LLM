@@ -1,0 +1,41 @@
+{
+  "stock": "HDFCBANK.NS",
+  "analysis_type": "Option Chain Analysis",
+  "conclusion": "BEARISH \u274c",
+  "confidence": "High",
+  "reasoning": "Option Chain Analysis at current price \u20b9994.75:\n\nCALLS Analysis (3 strikes at/above current price):\n- Open Interest Sum: 2,306\n- LTP Sum: \u20b958.50\n- Volume Sum: 3,325\n- ASK Sum: \u20b958.85\n\nPUTS Analysis (3 strikes at/below current price):\n- Open Interest Sum: 1,723\n- LTP Sum: \u20b938.45\n- Volume Sum: 1,880\n- ASK Sum: \u20b938.65\n\nSignal Analysis:\n- OI Signal: BEARISH (Calls OI: 2,306 vs Puts OI: 1,723)\n- LTP Signal: BEARISH (Calls LTP: \u20b958.50 vs Puts LTP: \u20b938.45)\n- Volume Signal: BEARISH (Calls Volume: 3,325 vs Puts Volume: 1,880)\n- ASK Signal: BEARISH (Calls ASK: \u20b958.85 vs Puts ASK: \u20b938.65)\n",
+  "data_points": {
+    "current_price": 994.75,
+    "calls_analysis": {
+      "oi_sum": "2306",
+      "ltp_sum": 58.49999999999999,
+      "volume_sum": "3325",
+      "ask_sum": 58.849999999999994,
+      "count": 3
+    },
+    "puts_analysis": {
+      "oi_sum": "1723",
+      "ltp_sum": 38.45,
+      "volume_sum": "1880",
+      "ask_sum": 38.65,
+      "count": 3
+    },
+    "signals": {
+      "oi": "BEARISH",
+      "ltp": "BEARISH",
+      "volume": "BEARISH",
+      "ask": "BEARISH"
+    },
+    "calls_strikes": [
+      995,
+      1000,
+      1005
+    ],
+    "puts_strikes": [
+      990,
+      985,
+      980
+    ]
+  },
+  "timestamp": "2025-10-25 08:44:28.479469"
+}

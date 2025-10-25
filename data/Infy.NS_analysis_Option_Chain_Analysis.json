@@ -1,0 +1,41 @@
+{
+  "stock": "Infy.NS",
+  "analysis_type": "Option Chain Analysis",
+  "conclusion": "BEARISH \u274c",
+  "confidence": "High",
+  "reasoning": "Option Chain Analysis at current price \u20b91525.4:\n\nCALLS Analysis (3 strikes at/above current price):\n- Open Interest Sum: 7,967\n- LTP Sum: \u20b954.75\n- Volume Sum: 11,976\n- ASK Sum: \u20b90.00\n\nPUTS Analysis (3 strikes at/below current price):\n- Open Interest Sum: 0\n- LTP Sum: \u20b90.00\n- Volume Sum: 0\n- ASK Sum: \u20b90.00\n\nSignal Analysis:\n- OI Signal: BEARISH (Calls OI: 7,967 vs Puts OI: 0)\n- LTP Signal: BEARISH (Calls LTP: \u20b954.75 vs Puts LTP: \u20b90.00)\n- Volume Signal: BEARISH (Calls Volume: 11,976 vs Puts Volume: 0)\n- ASK Signal: NEUTRAL (Calls ASK: \u20b90.00 vs Puts ASK: \u20b90.00)\n",
+  "data_points": {
+    "current_price": 1525.4,
+    "calls_analysis": {
+      "oi_sum": "7967",
+      "ltp_sum": 54.75,
+      "volume_sum": "11976",
+      "ask_sum": 0,
+      "count": 3
+    },
+    "puts_analysis": {
+      "oi_sum": 0,
+      "ltp_sum": 0,
+      "volume_sum": 0,
+      "ask_sum": 0,
+      "count": 3
+    },
+    "signals": {
+      "oi": "BEARISH",
+      "ltp": "BEARISH",
+      "volume": "BEARISH",
+      "ask": "NEUTRAL"
+    },
+    "calls_strikes": [
+      1540,
+      1560,
+      1580
+    ],
+    "puts_strikes": [
+      1520,
+      1500,
+      1480
+    ]
+  },
+  "timestamp": "2025-10-25 08:44:24.446269"
+}

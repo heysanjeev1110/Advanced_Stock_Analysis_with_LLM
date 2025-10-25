@@ -1,0 +1,30 @@
+{
+  "stock": "Infy.NS",
+  "analysis_type": "Volume Increase Analysis",
+  "conclusion": "NEUTRAL \u26a0\ufe0f",
+  "confidence": "Low",
+  "reasoning": "Volume increases were inconsistent - 1 out of 4 days met the 5% threshold.",
+  "data_points": {
+    "obv_values": [
+      -60333356,
+      -58634652,
+      -38276028,
+      -38276028,
+      -46928285
+    ],
+    "percentage_changes": [
+      -2.8155304339443674,
+      -34.7211474880076,
+      -0.0,
+      22.604897770479216
+    ],
+    "meets_threshold": [
+      false,
+      false,
+      false,
+      true
+    ],
+    "threshold": 5
+  },
+  "timestamp": "2025-10-25 08:44:24.440348"
+}
